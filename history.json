@@ -1,0 +1,182 @@
+{
+  "updatedAt": "2026-12-22T16:26:55.504Z",
+  "probeSource": "cliproxy-snapshot",
+  "models": {
+    "claude-opus-5-6": [
+      {
+        "ts": "2026-12-22T16:25:44.983Z",
+        "ttftMs": 3227,
+        "tokPerSec": 116.8,
+        "tokensEstimated": false
+      }
+    ],
+    "claude-opus-5-5": [
+      {
+        "ts": "2026-12-22T16:25:47.335Z",
+        "ttftMs": 5796,
+        "tokPerSec": 126.5,
+        "tokensEstimated": true
+      }
+    ],
+    "gpt-6-3-astra": [
+      {
+        "ts": "2026-12-22T16:25:48.704Z",
+        "ttftMs": 7057,
+        "tokPerSec": 107.1,
+        "tokensEstimated": true
+      }
+    ],
+    "claude-fable-5-2": [
+      {
+        "ts": "2026-12-22T16:25:54.117Z",
+        "ttftMs": 6105,
+        "tokPerSec": 125.5,
+        "tokensEstimated": true
+      }
+    ],
+    "gemini-4-neon": [
+      {
+        "ts": "2026-12-22T16:26:01.963Z",
+        "ttftMs": 20131,
+        "tokPerSec": 205.3,
+        "tokensEstimated": true
+      }
+    ],
+    "grok-4-7": [
+      {
+        "ts": "2026-12-22T16:26:07.232Z",
+        "ttftMs": 12677,
+        "tokPerSec": 176.6,
+        "tokensEstimated": true
+      }
+    ],
+    "claude-sonnet-5-6": [
+      {
+        "ts": "2026-12-22T16:26:08.139Z",
+        "ttftMs": 2524,
+        "tokPerSec": 137.1,
+        "tokensEstimated": false
+      }
+    ],
+    "qwen4-max": [
+      {
+        "ts": "2026-12-22T16:26:09.645Z",
+        "ttftMs": 6872,
+        "tokPerSec": 97.7,
+        "tokensEstimated": true
+      }
+    ],
+    "minimax-m4": [
+      {
+        "ts": "2026-12-22T16:26:11.232Z",
+        "ttftMs": 3915,
+        "tokPerSec": 1070.1,
+        "tokensEstimated": true
+      }
+    ],
+    "claude-sonnet-5-5": [
+      {
+        "ts": "2026-12-22T16:26:15.671Z",
+        "ttftMs": 2611,
+        "tokPerSec": 106.3,
+        "tokensEstimated": false
+      }
+    ],
+    "gpt-6-2-sol": [
+      {
+        "ts": "2026-12-22T16:26:17.798Z",
+        "ttftMs": 5707,
+        "tokPerSec": 179.4,
+        "tokensEstimated": false
+      }
+    ],
+    "gemini-helium": [
+      {
+        "ts": "2026-12-22T16:26:24.364Z",
+        "ttftMs": 13858,
+        "tokPerSec": 287.5,
+        "tokensEstimated": true
+      }
+    ],
+    "gemini-4-carbon": [
+      {
+        "ts": "2026-12-22T16:26:28.860Z",
+        "ttftMs": 7359,
+        "tokPerSec": 66.4,
+        "tokensEstimated": false
+      }
+    ],
+    "gemini-4-hydrogen": [
+      {
+        "ts": "2026-12-22T16:26:30.790Z",
+        "ttftMs": 14312,
+        "tokPerSec": 231.2,
+        "tokensEstimated": true
+      }
+    ],
+    "kimi-k3": [
+      {
+        "ts": "2026-12-22T16:26:33.075Z",
+        "ttftMs": 8708,
+        "tokPerSec": 1460,
+        "tokensEstimated": true
+      }
+    ],
+    "gpt-6-1-terra": [
+      {
+        "ts": "2026-12-22T16:26:35.818Z",
+        "ttftMs": 6033,
+        "tokPerSec": 94.6,
+        "tokensEstimated": true
+      }
+    ],
+    "claude-haiku-5-5": [
+      {
+        "ts": "2026-12-22T16:26:38.884Z",
+        "ttftMs": 2526,
+        "tokPerSec": 205.9,
+        "tokensEstimated": false
+      }
+    ],
+    "kimi-k2-7-code": [
+      {
+        "ts": "2026-12-22T16:26:42.723Z",
+        "ttftMs": 5276,
+        "tokPerSec": 1138.3,
+        "tokensEstimated": false
+      }
+    ],
+    "gpt-6-luna": [
+      {
+        "ts": "2026-12-22T16:26:45.483Z",
+        "ttftMs": 6600,
+        "tokPerSec": 92.4,
+        "tokensEstimated": true
+      }
+    ],
+    "gemini-3-5-flash-lite": [
+      {
+        "ts": "2026-12-22T16:26:45.771Z",
+        "ttftMs": 2738,
+        "tokPerSec": 211.2,
+        "tokensEstimated": false
+      }
+    ],
+    "gemini-3-1-flash-lite": [
+      {
+        "ts": "2026-12-22T16:26:48.573Z",
+        "ttftMs": 2778,
+        "tokPerSec": 174.6,
+        "tokensEstimated": false
+      }
+    ],
+    "grok-4-3": [
+      {
+        "ts": "2026-12-22T16:26:54.585Z",
+        "ttftMs": 16437,
+        "tokPerSec": 847.2,
+        "tokensEstimated": true
+      }
+    ]
+  }
+}
