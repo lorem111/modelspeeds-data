@@ -1,6 +1,6 @@
 {
   "source": "https://openrouter.ai/api/v1/models",
-  "lastSynced": "2026-12-26",
+  "lastSynced": "2026-12-27",
   "count": 81,
   "models": [
     {
@@ -32,20 +32,20 @@
       "supportsTools": true,
       "supportsReasoning": true,
       "isReasoningMandatory": true,
-      "snapshotTtftMs": 1518,
-      "p50TtftMs": 3094,
-      "p95TtftMs": 4540,
-      "tokensPerSec": 116.6,
-      "p50TokPerSec": 109.3,
-      "sampleCount": 8,
+      "snapshotTtftMs": 1602,
+      "p50TtftMs": 2961,
+      "p95TtftMs": 4514,
+      "tokensPerSec": 110.9,
+      "p50TokPerSec": 109.9,
+      "sampleCount": 9,
       "successRate": 1,
       "tokensEstimated": false,
       "probeStatus": "fresh",
       "probeSource": "cliproxy-snapshot",
       "probeModelId": "claude-opus-5-6",
-      "measuredAt": "2026-12-26T22:30:08.316Z",
-      "lastAttemptedAt": "2026-12-26T22:30:05.937Z",
-      "lastSucceededAt": "2026-12-26T22:30:08.316Z",
+      "measuredAt": "2026-12-27T22:30:07.270Z",
+      "lastAttemptedAt": "2026-12-27T22:30:04.770Z",
+      "lastSucceededAt": "2026-12-27T22:30:07.270Z",
       "consecutiveFailures": 0,
       "aaIntelligenceIndex": 65,
       "codingScore": 60,
@@ -60,10 +60,10 @@
       "uptime30m": 100,
       "supportsImplicitCaching": false,
       "prominenceScore": 97,
-      "valueScore": 54,
+      "valueScore": 53,
       "voiceReady": false,
       "telemetryStatus": "live",
-      "lastSynced": "2026-12-26"
+      "lastSynced": "2026-12-27"
     },
     {
       "slug": "gpt-6-3-astra",
@@ -95,20 +95,20 @@
       "supportsTools": true,
       "supportsReasoning": true,
       "isReasoningMandatory": true,
-      "snapshotTtftMs": 5051,
-      "p50TtftMs": 6412,
-      "p95TtftMs": 8759,
-      "tokensPerSec": 88.2,
-      "p50TokPerSec": 94.1,
-      "sampleCount": 8,
+      "snapshotTtftMs": 5125,
+      "p50TtftMs": 6393,
+      "p95TtftMs": 8628,
+      "tokensPerSec": 98.2,
+      "p50TokPerSec": 95.3,
+      "sampleCount": 9,
       "successRate": 1,
       "tokensEstimated": true,
       "probeStatus": "fresh",
       "probeSource": "cliproxy-snapshot",
       "probeModelId": "gpt-6.3-astra",
-      "measuredAt": "2026-12-26T22:30:11.867Z",
-      "lastAttemptedAt": "2026-12-26T22:30:05.946Z",
-      "lastSucceededAt": "2026-12-26T22:30:11.867Z",
+      "measuredAt": "2026-12-27T22:30:10.650Z",
+      "lastAttemptedAt": "2026-12-27T22:30:04.778Z",
+      "lastSucceededAt": "2026-12-27T22:30:10.650Z",
       "consecutiveFailures": 0,
       "aaIntelligenceIndex": 61,
       "codingScore": 55,
@@ -126,7 +126,7 @@
       "valueScore": 43,
       "voiceReady": false,
       "telemetryStatus": "live",
-      "lastSynced": "2026-12-26"
+      "lastSynced": "2026-12-27"
     },
     {
       "slug": "claude-fable-5-2",
@@ -157,20 +157,20 @@
       "supportsTools": true,
       "supportsReasoning": true,
       "isReasoningMandatory": true,
-      "snapshotTtftMs": 3700,
-      "p50TtftMs": 5973,
-      "p95TtftMs": 7120,
-      "tokensPerSec": 120.5,
-      "p50TokPerSec": 127.4,
-      "sampleCount": 6,
-      "successRate": 0.75,
+      "snapshotTtftMs": 4444,
+      "p50TtftMs": 5840,
+      "p95TtftMs": 7112,
+      "tokensPerSec": 117,
+      "p50TokPerSec": 126.4,
+      "sampleCount": 7,
+      "successRate": 0.778,
       "tokensEstimated": true,
       "probeStatus": "fresh",
       "probeSource": "cliproxy-snapshot",
       "probeModelId": "claude-fable-5-2",
-      "measuredAt": "2026-12-26T22:30:10.325Z",
-      "lastAttemptedAt": "2026-12-26T22:30:05.947Z",
-      "lastSucceededAt": "2026-12-26T22:30:10.325Z",
+      "measuredAt": "2026-12-27T22:30:09.782Z",
+      "lastAttemptedAt": "2026-12-27T22:30:04.779Z",
+      "lastSucceededAt": "2026-12-27T22:30:09.782Z",
       "consecutiveFailures": 0,
       "aaIntelligenceIndex": 62,
       "codingScore": 58,
@@ -184,10 +184,10 @@
       "uptime30m": 100,
       "supportsImplicitCaching": false,
       "prominenceScore": 94,
-      "valueScore": 45,
+      "valueScore": 44,
       "voiceReady": false,
       "telemetryStatus": "live",
-      "lastSynced": "2026-12-26"
+      "lastSynced": "2026-12-27"
     },
     {
       "slug": "gemini-4-neon",
@@ -220,20 +220,20 @@
       "supportsTools": true,
       "supportsReasoning": true,
       "isReasoningMandatory": true,
-      "snapshotTtftMs": 17480,
-      "p50TtftMs": 21739,
-      "p95TtftMs": 26762,
-      "tokensPerSec": 395.4,
-      "p50TokPerSec": 275.8,
-      "sampleCount": 8,
+      "snapshotTtftMs": 19785,
+      "p50TtftMs": 20131,
+      "p95TtftMs": 26661,
+      "tokensPerSec": 139.6,
+      "p50TokPerSec": 258.8,
+      "sampleCount": 9,
       "successRate": 1,
       "tokensEstimated": true,
       "probeStatus": "fresh",
       "probeSource": "cliproxy-snapshot",
       "probeModelId": "agy/gemini-4-neon",
-      "measuredAt": "2026-12-26T22:30:23.874Z",
-      "lastAttemptedAt": "2026-12-26T22:30:05.947Z",
-      "lastSucceededAt": "2026-12-26T22:30:23.874Z",
+      "measuredAt": "2026-12-27T22:30:25.427Z",
+      "lastAttemptedAt": "2026-12-27T22:30:04.779Z",
+      "lastSucceededAt": "2026-12-27T22:30:25.427Z",
       "consecutiveFailures": 0,
       "aaIntelligenceIndex": 59,
       "codingScore": 59,
@@ -246,10 +246,10 @@
       "uptime30m": 100,
       "supportsImplicitCaching": true,
       "prominenceScore": 94,
-      "valueScore": 52,
+      "valueScore": 47,
       "voiceReady": false,
       "telemetryStatus": "live",
-      "lastSynced": "2026-12-26"
+      "lastSynced": "2026-12-27"
     },
     {
       "slug": "claude-opus-5-5",
@@ -280,20 +280,20 @@
       "supportsTools": true,
       "supportsReasoning": true,
       "isReasoningMandatory": true,
-      "snapshotTtftMs": 4028,
-      "p50TtftMs": 5719,
-      "p95TtftMs": 8179,
-      "tokensPerSec": 132.2,
-      "p50TokPerSec": 132.1,
-      "sampleCount": 8,
+      "snapshotTtftMs": 4671,
+      "p50TtftMs": 5642,
+      "p95TtftMs": 8155,
+      "tokensPerSec": 130,
+      "p50TokPerSec": 132,
+      "sampleCount": 9,
       "successRate": 1,
       "tokensEstimated": true,
       "probeStatus": "fresh",
       "probeSource": "cliproxy-snapshot",
       "probeModelId": "claude-opus-5-5",
-      "measuredAt": "2026-12-26T22:30:13.007Z",
-      "lastAttemptedAt": "2026-12-26T22:30:08.317Z",
-      "lastSucceededAt": "2026-12-26T22:30:13.007Z",
+      "measuredAt": "2026-12-27T22:30:12.347Z",
+      "lastAttemptedAt": "2026-12-27T22:30:07.271Z",
+      "lastSucceededAt": "2026-12-27T22:30:12.347Z",
       "consecutiveFailures": 0,
       "aaIntelligenceIndex": 55,
       "codingScore": 58,
@@ -309,10 +309,10 @@
       "uptime30m": 100,
       "supportsImplicitCaching": false,
       "prominenceScore": 91,
-      "valueScore": 43,
+      "valueScore": 42,
       "voiceReady": false,
       "telemetryStatus": "live",
-      "lastSynced": "2026-12-26"
+      "lastSynced": "2026-12-27"
     },
     {
       "slug": "gemini-4-carbon",
@@ -345,20 +345,20 @@
       "supportsTools": true,
       "supportsReasoning": true,
       "isReasoningMandatory": true,
-      "snapshotTtftMs": 5830,
-      "p50TtftMs": 8587,
-      "p95TtftMs": 19499,
-      "tokensPerSec": 78,
-      "p50TokPerSec": 62.4,
-      "sampleCount": 8,
+      "snapshotTtftMs": 5919,
+      "p50TtftMs": 7359,
+      "p95TtftMs": 18821,
+      "tokensPerSec": 52.9,
+      "p50TokPerSec": 58.3,
+      "sampleCount": 9,
       "successRate": 1,
       "tokensEstimated": false,
       "probeStatus": "fresh",
       "probeSource": "cliproxy-snapshot",
       "probeModelId": "agy/gemini-4-carbon-low",
-      "measuredAt": "2026-12-26T22:30:52.227Z",
-      "lastAttemptedAt": "2026-12-26T22:30:10.325Z",
-      "lastSucceededAt": "2026-12-26T22:30:52.227Z",
+      "measuredAt": "2026-12-27T22:30:51.923Z",
+      "lastAttemptedAt": "2026-12-27T22:30:09.783Z",
+      "lastSucceededAt": "2026-12-27T22:30:51.923Z",
       "consecutiveFailures": 0,
       "aaIntelligenceIndex": 55,
       "codingScore": 55,
@@ -371,10 +371,10 @@
       "uptime30m": 100,
       "supportsImplicitCaching": true,
       "prominenceScore": 91,
-      "valueScore": 42,
+      "valueScore": 41,
       "voiceReady": false,
       "telemetryStatus": "live",
-      "lastSynced": "2026-12-26"
+      "lastSynced": "2026-12-27"
     },
     {
       "slug": "kimi-k3-1-pro",
@@ -411,36 +411,35 @@
       "tokensPerSec": null,
       "p50TokPerSec": 882.7,
       "sampleCount": 4,
-      "successRate": 0.5,
+      "successRate": 0.444,
       "tokensEstimated": null,
       "probeStatus": "failed",
       "probeSource": "cliproxy-snapshot",
       "probeModelId": "kimi-k3.1-pro",
       "measuredAt": null,
-      "lastAttemptedAt": "2026-12-26T22:30:11.868Z",
+      "lastAttemptedAt": "2026-12-27T22:30:10.651Z",
       "lastSucceededAt": "2026-12-25T20:02:22.906Z",
-      "consecutiveFailures": 2,
+      "consecutiveFailures": 3,
       "aaIntelligenceIndex": 43,
       "codingScore": 49,
       "endpointCount": 47,
       "providerNames": [
         "KT",
         "Wafer",
-        "Thinking Machines",
         "Nex AGI",
+        "Thinking Machines",
         "Ornn",
-        "Morph",
         "Relace",
+        "Morph",
         "Fireworks",
         "Sail Research",
         "InferenceNet",
-        "Io Net",
         "PrimaLabs",
         "Doubleword",
+        "Io Net",
         "AkashML",
         "DeepInfra",
         "DigitalOcean",
-        "Chutes",
         "Tenstorrent",
         "Featherless",
         "Inferact vLLM",
@@ -454,6 +453,7 @@
         "Azure",
         "Alibaba",
         "Particle AI",
+        "Chutes",
         "Amazon Bedrock"
       ],
       "uptime1d": 100,
@@ -463,7 +463,7 @@
       "valueScore": 50,
       "voiceReady": false,
       "telemetryStatus": "synced",
-      "lastSynced": "2026-12-26"
+      "lastSynced": "2026-12-27"
     },
     {
       "slug": "grok-4-7",
@@ -494,20 +494,20 @@
       "supportsTools": true,
       "supportsReasoning": true,
       "isReasoningMandatory": true,
-      "snapshotTtftMs": 6023,
-      "p50TtftMs": 13702,
-      "p95TtftMs": 16513,
-      "tokensPerSec": 242.6,
-      "p50TokPerSec": 238.3,
-      "sampleCount": 8,
+      "snapshotTtftMs": 8058,
+      "p50TtftMs": 12677,
+      "p95TtftMs": 16403,
+      "tokensPerSec": 415.1,
+      "p50TokPerSec": 242.6,
+      "sampleCount": 9,
       "successRate": 1,
       "tokensEstimated": true,
       "probeStatus": "fresh",
       "probeSource": "cliproxy-snapshot",
       "probeModelId": "x-ai/grok-4.7",
-      "measuredAt": "2026-12-26T22:30:19.359Z",
-      "lastAttemptedAt": "2026-12-26T22:30:13.007Z",
-      "lastSucceededAt": "2026-12-26T22:30:19.359Z",
+      "measuredAt": "2026-12-27T22:30:20.581Z",
+      "lastAttemptedAt": "2026-12-27T22:30:12.347Z",
+      "lastSucceededAt": "2026-12-27T22:30:20.581Z",
       "consecutiveFailures": 0,
       "aaIntelligenceIndex": 34,
       "codingScore": 42,
@@ -521,10 +521,10 @@
       "uptime30m": 100,
       "supportsImplicitCaching": true,
       "prominenceScore": 79,
-      "valueScore": 34,
+      "valueScore": 33,
       "voiceReady": false,
       "telemetryStatus": "live",
-      "lastSynced": "2026-12-26"
+      "lastSynced": "2026-12-27"
     },
     {
       "slug": "claude-sonnet-5-6",
@@ -555,20 +555,20 @@
       "supportsTools": true,
       "supportsReasoning": true,
       "isReasoningMandatory": true,
-      "snapshotTtftMs": 2793,
-      "p50TtftMs": 2524,
-      "p95TtftMs": 9899,
-      "tokensPerSec": 191.9,
-      "p50TokPerSec": 163.8,
-      "sampleCount": 8,
+      "snapshotTtftMs": 940,
+      "p50TtftMs": 2523,
+      "p95TtftMs": 9545,
+      "tokensPerSec": 144.3,
+      "p50TokPerSec": 163.7,
+      "sampleCount": 9,
       "successRate": 1,
       "tokensEstimated": false,
       "probeStatus": "fresh",
       "probeSource": "cliproxy-snapshot",
       "probeModelId": "claude-sonnet-5-6",
-      "measuredAt": "2026-12-26T22:30:22.652Z",
-      "lastAttemptedAt": "2026-12-26T22:30:19.359Z",
-      "lastSucceededAt": "2026-12-26T22:30:22.652Z",
+      "measuredAt": "2026-12-27T22:30:21.082Z",
+      "lastAttemptedAt": "2026-12-27T22:30:19.472Z",
+      "lastSucceededAt": "2026-12-27T22:30:21.082Z",
       "consecutiveFailures": 0,
       "aaIntelligenceIndex": 59,
       "codingScore": 57,
@@ -584,10 +584,10 @@
       "uptime30m": 100,
       "supportsImplicitCaching": false,
       "prominenceScore": 77,
-      "valueScore": 53,
+      "valueScore": 56,
       "voiceReady": false,
       "telemetryStatus": "live",
-      "lastSynced": "2026-12-26"
+      "lastSynced": "2026-12-27"
     },
     {
       "slug": "minimax-m4",
@@ -624,15 +624,15 @@
       "tokensPerSec": null,
       "p50TokPerSec": 1141.7,
       "sampleCount": 2,
-      "successRate": 0.25,
+      "successRate": 0.222,
       "tokensEstimated": null,
       "probeStatus": "failed",
       "probeSource": "cliproxy-snapshot",
       "probeModelId": "minimax/minimax-m4",
       "measuredAt": null,
-      "lastAttemptedAt": "2026-12-26T22:30:22.652Z",
+      "lastAttemptedAt": "2026-12-27T22:30:20.582Z",
       "lastSucceededAt": "2026-12-25T20:00:27.532Z",
-      "consecutiveFailures": 3,
+      "consecutiveFailures": 4,
       "aaIntelligenceIndex": 43,
       "codingScore": null,
       "endpointCount": 3,
@@ -648,7 +648,7 @@
       "valueScore": 55,
       "voiceReady": false,
       "telemetryStatus": "synced",
-      "lastSynced": "2026-12-26"
+      "lastSynced": "2026-12-27"
     },
     {
       "slug": "glm-5-4",
@@ -691,30 +691,31 @@
       "probeSource": "cliproxy-snapshot",
       "probeModelId": "z-ai/glm-5.4",
       "measuredAt": null,
-      "lastAttemptedAt": "2026-12-26T22:30:23.874Z",
+      "lastAttemptedAt": "2026-12-27T22:30:21.083Z",
       "lastSucceededAt": null,
-      "consecutiveFailures": 8,
+      "consecutiveFailures": 9,
       "aaIntelligenceIndex": 37,
       "codingScore": null,
-      "endpointCount": 25,
+      "endpointCount": 26,
       "providerNames": [
         "Thinking Machines",
+        "InferenceNet",
         "Ornn",
+        "Pearl Research",
         "River",
         "Morph",
-        "InferenceNet",
         "DeepInfra",
         "Nex AGI",
         "Wafer",
         "PrimaLabs",
         "Inworld",
         "PrimeIntellect",
+        "Friendli",
         "Inferact vLLM",
         "Parasail",
         "Amazon Bedrock",
         "Mistral",
         "Modal",
-        "Friendli",
         "Crusoe",
         "BaseTen",
         "Z.AI",
@@ -727,7 +728,75 @@
       "valueScore": 43,
       "voiceReady": false,
       "telemetryStatus": "synced",
-      "lastSynced": "2026-12-26"
+      "lastSynced": "2026-12-27"
+    },
+    {
+      "slug": "deepseek-v4-pro-0813",
+      "name": "DeepSeek V4 Pro 0813",
+      "provider": "DeepSeek",
+      "providerSlug": "deepseek",
+      "openrouterId": "deepseek/deepseek-v4-pro-0813",
+      "tier": "Flagship",
+      "description": "DeepSeek V4 Pro 0813 is a large-scale mixture-of-experts model from DeepSeek. This is the GA release of DeepSeek V4 Pro.",
+      "created": 1786549364,
+      "inputPer1M": 1.32,
+      "outputPer1M": 3.96,
+      "cacheReadPer1M": 0.044,
+      "cacheWritePer1M": null,
+      "blendedPer1M": 1.98,
+      "isFree": false,
+      "contextWindow": 1048576,
+      "maxOutput": 393216,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "isOpenWeight": true,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "isReasoningMandatory": false,
+      "snapshotTtftMs": 1813,
+      "p50TtftMs": 1847,
+      "p95TtftMs": 1878,
+      "tokensPerSec": 54.5,
+      "p50TokPerSec": 58.1,
+      "sampleCount": 2,
+      "successRate": 0.222,
+      "tokensEstimated": false,
+      "probeStatus": "fresh",
+      "probeSource": "cliproxy-snapshot",
+      "probeModelId": "deepseek/deepseek-v4-pro",
+      "measuredAt": "2026-12-27T22:30:34.258Z",
+      "lastAttemptedAt": "2026-12-27T22:30:31.373Z",
+      "lastSucceededAt": "2026-12-27T22:30:34.258Z",
+      "consecutiveFailures": 0,
+      "aaIntelligenceIndex": null,
+      "codingScore": null,
+      "endpointCount": 17,
+      "providerNames": [
+        "Alibaba",
+        "DeepSeek",
+        "Wafer",
+        "DeepInfra",
+        "Pearl Research",
+        "CoreWeave",
+        "Inworld",
+        "BaseTen",
+        "Baidu",
+        "Parasail",
+        "DigitalOcean",
+        "SiliconFlow"
+      ],
+      "uptime1d": 100,
+      "uptime30m": 100,
+      "supportsImplicitCaching": true,
+      "prominenceScore": 77,
+      "valueScore": 33,
+      "voiceReady": false,
+      "telemetryStatus": "live",
+      "lastSynced": "2026-12-27"
     },
     {
       "slug": "ergo-1-0",
@@ -775,7 +844,6 @@
       "codingScore": null,
       "endpointCount": 12,
       "providerNames": [
-        "Chutes",
         "InferenceNet",
         "Doubleword",
         "Morph",
@@ -783,7 +851,8 @@
         "PrimaLabs",
         "AkashML",
         "Reka",
-        "Amazon Bedrock"
+        "Amazon Bedrock",
+        "Chutes"
       ],
       "uptime1d": 100,
       "uptime30m": 100,
@@ -792,7 +861,7 @@
       "valueScore": 45,
       "voiceReady": false,
       "telemetryStatus": "synced",
-      "lastSynced": "2026-12-26"
+      "lastSynced": "2026-12-27"
     },
     {
       "slug": "kimi-k3",
@@ -823,20 +892,20 @@
       "supportsTools": true,
       "supportsReasoning": true,
       "isReasoningMandatory": false,
-      "snapshotTtftMs": 1845,
-      "p50TtftMs": 5746,
-      "p95TtftMs": 12851,
-      "tokensPerSec": 68.9,
-      "p50TokPerSec": 456.3,
-      "sampleCount": 7,
-      "successRate": 0.875,
+      "snapshotTtftMs": 2012,
+      "p50TtftMs": 5573,
+      "p95TtftMs": 12555,
+      "tokensPerSec": 1219.2,
+      "p50TokPerSec": 837.8,
+      "sampleCount": 8,
+      "successRate": 0.889,
       "tokensEstimated": false,
       "probeStatus": "fresh",
       "probeSource": "cliproxy-snapshot",
       "probeModelId": "kimi-k3",
-      "measuredAt": "2026-12-26T22:30:37.811Z",
-      "lastAttemptedAt": "2026-12-26T22:30:34.641Z",
-      "lastSucceededAt": "2026-12-26T22:30:37.811Z",
+      "measuredAt": "2026-12-27T22:30:25.333Z",
+      "lastAttemptedAt": "2026-12-27T22:30:23.242Z",
+      "lastSucceededAt": "2026-12-27T22:30:25.333Z",
       "consecutiveFailures": 0,
       "aaIntelligenceIndex": null,
       "codingScore": null,
@@ -864,10 +933,10 @@
       "uptime30m": 100,
       "supportsImplicitCaching": true,
       "prominenceScore": 76,
-      "valueScore": 22,
+      "valueScore": 40,
       "voiceReady": true,
       "telemetryStatus": "live",
-      "lastSynced": "2026-12-26"
+      "lastSynced": "2026-12-27"
     },
     {
       "slug": "gemini-helium",
@@ -900,20 +969,20 @@
       "supportsTools": true,
       "supportsReasoning": true,
       "isReasoningMandatory": true,
-      "snapshotTtftMs": 10746,
-      "p50TtftMs": 13048,
-      "p95TtftMs": 29111,
-      "tokensPerSec": 624.3,
-      "p50TokPerSec": 368.1,
-      "sampleCount": 8,
+      "snapshotTtftMs": 14755,
+      "p50TtftMs": 13858,
+      "p95TtftMs": 28436,
+      "tokensPerSec": 413.9,
+      "p50TokPerSec": 406.7,
+      "sampleCount": 9,
       "successRate": 1,
       "tokensEstimated": true,
       "probeStatus": "fresh",
       "probeSource": "cliproxy-snapshot",
       "probeModelId": "agy/gemini-helium",
-      "measuredAt": "2026-12-26T22:30:39.570Z",
-      "lastAttemptedAt": "2026-12-26T22:30:28.027Z",
-      "lastSucceededAt": "2026-12-26T22:30:39.570Z",
+      "measuredAt": "2026-12-27T22:30:38.606Z",
+      "lastAttemptedAt": "2026-12-27T22:30:23.431Z",
+      "lastSucceededAt": "2026-12-27T22:30:38.606Z",
       "consecutiveFailures": 0,
       "aaIntelligenceIndex": 55,
       "codingScore": 50,
@@ -926,10 +995,10 @@
       "uptime30m": 100,
       "supportsImplicitCaching": true,
       "prominenceScore": 74,
-      "valueScore": 58,
+      "valueScore": 51,
       "voiceReady": false,
       "telemetryStatus": "live",
-      "lastSynced": "2026-12-26"
+      "lastSynced": "2026-12-27"
     },
     {
       "slug": "gpt-6-2-sol",
@@ -960,20 +1029,20 @@
       "supportsTools": true,
       "supportsReasoning": true,
       "isReasoningMandatory": true,
-      "snapshotTtftMs": 3141,
-      "p50TtftMs": 5181,
-      "p95TtftMs": 22054,
-      "tokensPerSec": 166.1,
-      "p50TokPerSec": 174.5,
-      "sampleCount": 8,
+      "snapshotTtftMs": 3057,
+      "p50TtftMs": 4966,
+      "p95TtftMs": 20824,
+      "tokensPerSec": 173.9,
+      "p50TokPerSec": 173.9,
+      "sampleCount": 9,
       "successRate": 1,
       "tokensEstimated": false,
       "probeStatus": "fresh",
       "probeSource": "cliproxy-snapshot",
       "probeModelId": "gpt-6.2-sol",
-      "measuredAt": "2026-12-26T22:30:32.869Z",
-      "lastAttemptedAt": "2026-12-26T22:30:28.834Z",
-      "lastSucceededAt": "2026-12-26T22:30:32.869Z",
+      "measuredAt": "2026-12-27T22:30:29.310Z",
+      "lastAttemptedAt": "2026-12-27T22:30:25.333Z",
+      "lastSucceededAt": "2026-12-27T22:30:29.310Z",
       "consecutiveFailures": 0,
       "aaIntelligenceIndex": 54,
       "codingScore": 50,
@@ -988,10 +1057,10 @@
       "uptime30m": 100,
       "supportsImplicitCaching": false,
       "prominenceScore": 74,
-      "valueScore": 48,
+      "valueScore": 47,
       "voiceReady": false,
       "telemetryStatus": "live",
-      "lastSynced": "2026-12-26"
+      "lastSynced": "2026-12-27"
     },
     {
       "slug": "kimi-k3-2-flash",
@@ -1050,7 +1119,7 @@
       "valueScore": 65,
       "voiceReady": false,
       "telemetryStatus": "synced",
-      "lastSynced": "2026-12-26"
+      "lastSynced": "2026-12-27"
     },
     {
       "slug": "muse-wonder",
@@ -1113,7 +1182,7 @@
       "valueScore": 34,
       "voiceReady": false,
       "telemetryStatus": "synced",
-      "lastSynced": "2026-12-26"
+      "lastSynced": "2026-12-27"
     },
     {
       "slug": "qwen4-max",
@@ -1150,15 +1219,15 @@
       "tokensPerSec": null,
       "p50TokPerSec": 171.3,
       "sampleCount": 5,
-      "successRate": 0.625,
+      "successRate": 0.556,
       "tokensEstimated": null,
       "probeStatus": "failed",
       "probeSource": "cliproxy-snapshot",
       "probeModelId": "qwen/qwen4-max",
       "measuredAt": null,
-      "lastAttemptedAt": "2026-12-26T22:30:16.707Z",
+      "lastAttemptedAt": "2026-12-27T22:30:25.428Z",
       "lastSucceededAt": "2026-12-25T22:30:30.474Z",
-      "consecutiveFailures": 1,
+      "consecutiveFailures": 2,
       "aaIntelligenceIndex": 39,
       "codingScore": null,
       "endpointCount": 2,
@@ -1172,7 +1241,7 @@
       "valueScore": 46,
       "voiceReady": false,
       "telemetryStatus": "synced",
-      "lastSynced": "2026-12-26"
+      "lastSynced": "2026-12-27"
     },
     {
       "slug": "claude-sonnet-5-5",
@@ -1203,20 +1272,20 @@
       "supportsTools": true,
       "supportsReasoning": true,
       "isReasoningMandatory": true,
-      "snapshotTtftMs": 716,
-      "p50TtftMs": 2557,
-      "p95TtftMs": 8820,
-      "tokensPerSec": 104.8,
-      "p50TokPerSec": 107.7,
-      "sampleCount": 8,
+      "snapshotTtftMs": 864,
+      "p50TtftMs": 2545,
+      "p95TtftMs": 8803,
+      "tokensPerSec": 116.5,
+      "p50TokPerSec": 109.1,
+      "sampleCount": 9,
       "successRate": 1,
       "tokensEstimated": false,
       "probeStatus": "fresh",
       "probeSource": "cliproxy-snapshot",
       "probeModelId": "claude-sonnet-5-5",
-      "measuredAt": "2026-12-26T22:30:34.640Z",
-      "lastAttemptedAt": "2026-12-26T22:30:32.870Z",
-      "lastSucceededAt": "2026-12-26T22:30:34.640Z",
+      "measuredAt": "2026-12-27T22:30:31.002Z",
+      "lastAttemptedAt": "2026-12-27T22:30:29.311Z",
+      "lastSucceededAt": "2026-12-27T22:30:31.002Z",
       "consecutiveFailures": 0,
       "aaIntelligenceIndex": 52,
       "codingScore": 56,
@@ -1232,10 +1301,10 @@
       "uptime30m": 100,
       "supportsImplicitCaching": false,
       "prominenceScore": 71,
-      "valueScore": 52,
+      "valueScore": 51,
       "voiceReady": false,
       "telemetryStatus": "live",
-      "lastSynced": "2026-12-26"
+      "lastSynced": "2026-12-27"
     },
     {
       "slug": "gemini-4-hydrogen",
@@ -1268,20 +1337,20 @@
       "supportsTools": true,
       "supportsReasoning": true,
       "isReasoningMandatory": true,
-      "snapshotTtftMs": 10161,
-      "p50TtftMs": 13190,
-      "p95TtftMs": 16458,
-      "tokensPerSec": 273,
-      "p50TokPerSec": 284.8,
-      "sampleCount": 8,
+      "snapshotTtftMs": 9102,
+      "p50TtftMs": 12067,
+      "p95TtftMs": 16392,
+      "tokensPerSec": 321.1,
+      "p50TokPerSec": 286.8,
+      "sampleCount": 9,
       "successRate": 1,
       "tokensEstimated": true,
       "probeStatus": "fresh",
       "probeSource": "cliproxy-snapshot",
       "probeModelId": "agy/gemini-4-hydrogen",
-      "measuredAt": "2026-12-26T22:30:44.942Z",
-      "lastAttemptedAt": "2026-12-26T22:30:33.980Z",
-      "lastSucceededAt": "2026-12-26T22:30:44.942Z",
+      "measuredAt": "2026-12-27T22:30:40.757Z",
+      "lastAttemptedAt": "2026-12-27T22:30:31.003Z",
+      "lastSucceededAt": "2026-12-27T22:30:40.757Z",
       "consecutiveFailures": 0,
       "aaIntelligenceIndex": 51,
       "codingScore": 52,
@@ -1294,78 +1363,10 @@
       "uptime30m": 100,
       "supportsImplicitCaching": true,
       "prominenceScore": 71,
-      "valueScore": 48,
+      "valueScore": 47,
       "voiceReady": false,
       "telemetryStatus": "live",
-      "lastSynced": "2026-12-26"
-    },
-    {
-      "slug": "deepseek-v4-pro-0813",
-      "name": "DeepSeek V4 Pro 0813",
-      "provider": "DeepSeek",
-      "providerSlug": "deepseek",
-      "openrouterId": "deepseek/deepseek-v4-pro-0813",
-      "tier": "Flagship",
-      "description": "DeepSeek V4 Pro 0813 is a large-scale mixture-of-experts model from DeepSeek. This is the GA release of DeepSeek V4 Pro.",
-      "created": 1786549364,
-      "inputPer1M": 1.32,
-      "outputPer1M": 3.96,
-      "cacheReadPer1M": 0.044,
-      "cacheWritePer1M": null,
-      "blendedPer1M": 1.98,
-      "isFree": false,
-      "contextWindow": 1048576,
-      "maxOutput": 393216,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "isOpenWeight": true,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "isReasoningMandatory": false,
-      "snapshotTtftMs": null,
-      "p50TtftMs": 1881,
-      "p95TtftMs": null,
-      "tokensPerSec": null,
-      "p50TokPerSec": 61.7,
-      "sampleCount": 1,
-      "successRate": 0.125,
-      "tokensEstimated": null,
-      "probeStatus": "failed",
-      "probeSource": "cliproxy-snapshot",
-      "probeModelId": "deepseek/deepseek-v4-pro",
-      "measuredAt": null,
-      "lastAttemptedAt": "2026-12-26T22:30:28.023Z",
-      "lastSucceededAt": "2026-12-25T22:30:33.314Z",
-      "consecutiveFailures": 1,
-      "aaIntelligenceIndex": null,
-      "codingScore": null,
-      "endpointCount": 17,
-      "providerNames": [
-        "Alibaba",
-        "DeepSeek",
-        "Wafer",
-        "DeepInfra",
-        "Pearl Research",
-        "CoreWeave",
-        "Inworld",
-        "BaseTen",
-        "Baidu",
-        "Parasail",
-        "DigitalOcean",
-        "SiliconFlow"
-      ],
-      "uptime1d": 100,
-      "uptime30m": 100,
-      "supportsImplicitCaching": true,
-      "prominenceScore": 71,
-      "valueScore": 42,
-      "voiceReady": false,
-      "telemetryStatus": "synced",
-      "lastSynced": "2026-12-26"
+      "lastSynced": "2026-12-27"
     },
     {
       "slug": "gpt-6-1-terra",
@@ -1396,20 +1397,20 @@
       "supportsTools": true,
       "supportsReasoning": true,
       "isReasoningMandatory": false,
-      "snapshotTtftMs": 4513,
-      "p50TtftMs": 4988,
-      "p95TtftMs": 6635,
-      "tokensPerSec": 304.6,
-      "p50TokPerSec": 184.3,
-      "sampleCount": 8,
+      "snapshotTtftMs": 3302,
+      "p50TtftMs": 4597,
+      "p95TtftMs": 6617,
+      "tokensPerSec": 180.9,
+      "p50TokPerSec": 180.9,
+      "sampleCount": 9,
       "successRate": 1,
       "tokensEstimated": false,
       "probeStatus": "fresh",
       "probeSource": "cliproxy-snapshot",
       "probeModelId": "gpt-6.1-terra",
-      "measuredAt": "2026-12-26T22:30:42.859Z",
-      "lastAttemptedAt": "2026-12-26T22:30:37.812Z",
-      "lastSucceededAt": "2026-12-26T22:30:42.859Z",
+      "measuredAt": "2026-12-27T22:30:38.523Z",
+      "lastAttemptedAt": "2026-12-27T22:30:34.258Z",
+      "lastSucceededAt": "2026-12-27T22:30:38.523Z",
       "consecutiveFailures": 0,
       "aaIntelligenceIndex": 47,
       "codingScore": 49,
@@ -1423,10 +1424,10 @@
       "uptime30m": 100,
       "supportsImplicitCaching": false,
       "prominenceScore": 68,
-      "valueScore": 50,
-      "voiceReady": false,
+      "valueScore": 47,
+      "voiceReady": true,
       "telemetryStatus": "live",
-      "lastSynced": "2026-12-26"
+      "lastSynced": "2026-12-27"
     },
     {
       "slug": "gpt-5-5",
@@ -1486,7 +1487,7 @@
       "valueScore": 6,
       "voiceReady": false,
       "telemetryStatus": "synced",
-      "lastSynced": "2026-12-26"
+      "lastSynced": "2026-12-27"
     },
     {
       "slug": "mistral-large-4-0",
@@ -1522,15 +1523,15 @@
       "tokensPerSec": null,
       "p50TokPerSec": 139.4,
       "sampleCount": 1,
-      "successRate": 0.125,
+      "successRate": 0.111,
       "tokensEstimated": null,
       "probeStatus": "failed",
       "probeSource": "cliproxy-snapshot",
       "probeModelId": "mistralai/mistral-large-4-0",
       "measuredAt": null,
-      "lastAttemptedAt": "2026-12-26T22:30:39.570Z",
+      "lastAttemptedAt": "2026-12-27T22:30:38.523Z",
       "lastSucceededAt": "2026-12-23T22:31:16.577Z",
-      "consecutiveFailures": 5,
+      "consecutiveFailures": 6,
       "aaIntelligenceIndex": 24,
       "codingScore": 41,
       "endpointCount": 1,
@@ -1544,7 +1545,7 @@
       "valueScore": 37,
       "voiceReady": false,
       "telemetryStatus": "synced",
-      "lastSynced": "2026-12-26"
+      "lastSynced": "2026-12-27"
     },
     {
       "slug": "deepseek-v4-1-flash-1214",
@@ -1580,36 +1581,35 @@
       "tokensPerSec": null,
       "p50TokPerSec": 1090,
       "sampleCount": 4,
-      "successRate": 0.5,
+      "successRate": 0.444,
       "tokensEstimated": null,
       "probeStatus": "failed",
       "probeSource": "cliproxy-snapshot",
       "probeModelId": "deepseek/deepseek-v4.1-flash",
       "measuredAt": null,
-      "lastAttemptedAt": "2026-12-26T22:30:42.859Z",
+      "lastAttemptedAt": "2026-12-27T22:30:38.606Z",
       "lastSucceededAt": "2026-12-25T22:30:41.368Z",
-      "consecutiveFailures": 1,
+      "consecutiveFailures": 2,
       "aaIntelligenceIndex": 40,
       "codingScore": 49,
-      "endpointCount": 69,
+      "endpointCount": 70,
       "providerNames": [
         "PrimaLabs",
         "ModelRun",
         "DekaLLM",
         "Wafer",
         "Fireworks",
+        "Morph",
         "Doubleword",
         "Pearl Research",
-        "Morph",
         "Pareto Inference",
         "Particle AI",
-        "Hyperbolic",
         "Together",
+        "Hyperbolic",
         "SiliconFlow",
         "StreamLake",
         "StepFun",
         "Parasail",
-        "Cloudflare",
         "Krea",
         "Nex AGI",
         "Sail Research",
@@ -1619,6 +1619,7 @@
         "Cohere",
         "Reka",
         "Makora",
+        "Tenstorrent",
         "Relace",
         "Featherless",
         "Baidu",
@@ -1629,17 +1630,17 @@
         "River",
         "PrimeIntellect",
         "Inceptron",
+        "Cloudflare",
         "Modal",
         "InferenceNet",
         "DigitalOcean",
         "CoreWeave",
         "DeepSeek",
         "Alibaba",
+        "BaseTen",
+        "Friendli",
         "Confidential AI",
         "Crusoe",
-        "Friendli",
-        "Tenstorrent",
-        "BaseTen",
         "Chutes",
         "Inferact vLLM"
       ],
@@ -1650,7 +1651,7 @@
       "valueScore": 72,
       "voiceReady": false,
       "telemetryStatus": "synced",
-      "lastSynced": "2026-12-26"
+      "lastSynced": "2026-12-27"
     },
     {
       "slug": "claude-haiku-5-5",
@@ -1681,20 +1682,20 @@
       "supportsTools": true,
       "supportsReasoning": true,
       "isReasoningMandatory": false,
-      "snapshotTtftMs": 602,
-      "p50TtftMs": 2525,
-      "p95TtftMs": 9210,
-      "tokensPerSec": 200.6,
-      "p50TokPerSec": 199.8,
-      "sampleCount": 8,
+      "snapshotTtftMs": 648,
+      "p50TtftMs": 2523,
+      "p95TtftMs": 8755,
+      "tokensPerSec": 179.3,
+      "p50TokPerSec": 199.1,
+      "sampleCount": 9,
       "successRate": 1,
       "tokensEstimated": false,
       "probeStatus": "fresh",
       "probeSource": "cliproxy-snapshot",
       "probeModelId": "claude-haiku-5-5",
-      "measuredAt": "2026-12-26T22:30:46.223Z",
-      "lastAttemptedAt": "2026-12-26T22:30:44.942Z",
-      "lastSucceededAt": "2026-12-26T22:30:46.223Z",
+      "measuredAt": "2026-12-27T22:30:42.115Z",
+      "lastAttemptedAt": "2026-12-27T22:30:40.758Z",
+      "lastSucceededAt": "2026-12-27T22:30:42.115Z",
       "consecutiveFailures": 0,
       "aaIntelligenceIndex": 34,
       "codingScore": 30,
@@ -1710,10 +1711,10 @@
       "uptime30m": 100,
       "supportsImplicitCaching": false,
       "prominenceScore": 49,
-      "valueScore": 62,
+      "valueScore": 60,
       "voiceReady": true,
       "telemetryStatus": "live",
-      "lastSynced": "2026-12-26"
+      "lastSynced": "2026-12-27"
     },
     {
       "slug": "kimi-k2-7-code",
@@ -1743,20 +1744,20 @@
       "supportsTools": true,
       "supportsReasoning": true,
       "isReasoningMandatory": true,
-      "snapshotTtftMs": 1600,
-      "p50TtftMs": 3558,
-      "p95TtftMs": 5252,
-      "tokensPerSec": 38.4,
-      "p50TokPerSec": 377.6,
-      "sampleCount": 6,
-      "successRate": 0.75,
+      "snapshotTtftMs": 1361,
+      "p50TtftMs": 3146,
+      "p95TtftMs": 5248,
+      "tokensPerSec": 50.5,
+      "p50TokPerSec": 352.4,
+      "sampleCount": 7,
+      "successRate": 0.778,
       "tokensEstimated": false,
       "probeStatus": "fresh",
       "probeSource": "cliproxy-snapshot",
       "probeModelId": "kimi-k2.7-code",
-      "measuredAt": "2026-12-26T22:30:50.425Z",
-      "lastAttemptedAt": "2026-12-26T22:30:46.684Z",
-      "lastSucceededAt": "2026-12-26T22:30:50.425Z",
+      "measuredAt": "2026-12-27T22:30:43.606Z",
+      "lastAttemptedAt": "2026-12-27T22:30:40.858Z",
+      "lastSucceededAt": "2026-12-27T22:30:43.606Z",
       "consecutiveFailures": 0,
       "aaIntelligenceIndex": null,
       "codingScore": null,
@@ -1773,10 +1774,10 @@
       "uptime30m": 100,
       "supportsImplicitCaching": true,
       "prominenceScore": 49,
-      "valueScore": 39,
+      "valueScore": 41,
       "voiceReady": false,
       "telemetryStatus": "live",
-      "lastSynced": "2026-12-26"
+      "lastSynced": "2026-12-27"
     },
     {
       "slug": "glm-5-3",
@@ -1822,13 +1823,12 @@
       "consecutiveFailures": 0,
       "aaIntelligenceIndex": null,
       "codingScore": 40,
-      "endpointCount": 47,
+      "endpointCount": 46,
       "providerNames": [
         "Wafer",
         "AkashML",
         "InferenceNet",
         "Fireworks",
-        "Tenstorrent",
         "DeepInfra",
         "Cloudflare",
         "Pearl Research",
@@ -1836,6 +1836,7 @@
         "Doubleword",
         "Decart",
         "ModelRun",
+        "Tenstorrent",
         "Inceptron",
         "SiliconFlow",
         "Relace",
@@ -1843,6 +1844,7 @@
         "Sail Research",
         "Reka",
         "DigitalOcean",
+        "BaseTen",
         "Mistral",
         "Alibaba",
         "Together",
@@ -1851,8 +1853,7 @@
         "Parasail",
         "Modal",
         "Z.AI",
-        "Amazon Bedrock",
-        "BaseTen"
+        "Amazon Bedrock"
       ],
       "uptime1d": 100,
       "uptime30m": 100,
@@ -1861,7 +1862,7 @@
       "valueScore": 63,
       "voiceReady": false,
       "telemetryStatus": "synced",
-      "lastSynced": "2026-12-26"
+      "lastSynced": "2026-12-27"
     },
     {
       "slug": "muse-ember-1-1",
@@ -1924,7 +1925,7 @@
       "valueScore": 66,
       "voiceReady": false,
       "telemetryStatus": "synced",
-      "lastSynced": "2026-12-26"
+      "lastSynced": "2026-12-27"
     },
     {
       "slug": "gpt-6-luna",
@@ -1955,20 +1956,20 @@
       "supportsTools": true,
       "supportsReasoning": true,
       "isReasoningMandatory": false,
-      "snapshotTtftMs": 707,
-      "p50TtftMs": 2735,
-      "p95TtftMs": 5595,
-      "tokensPerSec": 60.4,
-      "p50TokPerSec": 61.5,
-      "sampleCount": 8,
+      "snapshotTtftMs": 981,
+      "p50TtftMs": 2662,
+      "p95TtftMs": 5452,
+      "tokensPerSec": 59.4,
+      "p50TokPerSec": 60.4,
+      "sampleCount": 9,
       "successRate": 1,
       "tokensEstimated": false,
       "probeStatus": "fresh",
       "probeSource": "cliproxy-snapshot",
       "probeModelId": "gpt-6-luna",
-      "measuredAt": "2026-12-26T22:30:47.878Z",
-      "lastAttemptedAt": "2026-12-26T22:30:46.223Z",
-      "lastSucceededAt": "2026-12-26T22:30:47.878Z",
+      "measuredAt": "2026-12-27T22:30:44.131Z",
+      "lastAttemptedAt": "2026-12-27T22:30:42.115Z",
+      "lastSucceededAt": "2026-12-27T22:30:44.131Z",
       "consecutiveFailures": 0,
       "aaIntelligenceIndex": 24,
       "codingScore": 26,
@@ -1983,10 +1984,10 @@
       "uptime30m": 100,
       "supportsImplicitCaching": false,
       "prominenceScore": 44,
-      "valueScore": 49,
+      "valueScore": 47,
       "voiceReady": false,
       "telemetryStatus": "live",
-      "lastSynced": "2026-12-26"
+      "lastSynced": "2026-12-27"
     },
     {
       "slug": "gpt-6-2-astra-pro",
@@ -2040,13 +2041,13 @@
         "Azure"
       ],
       "uptime1d": 100,
-      "uptime30m": null,
+      "uptime30m": 100,
       "supportsImplicitCaching": false,
       "prominenceScore": 44,
       "valueScore": 0,
       "voiceReady": false,
       "telemetryStatus": "synced",
-      "lastSynced": "2026-12-26"
+      "lastSynced": "2026-12-27"
     },
     {
       "slug": "mistral-5-flash",
@@ -2104,7 +2105,7 @@
       "valueScore": 66,
       "voiceReady": false,
       "telemetryStatus": "synced",
-      "lastSynced": "2026-12-26"
+      "lastSynced": "2026-12-27"
     },
     {
       "slug": "muse-glimmer-1-5",
@@ -2115,14 +2116,14 @@
       "tier": "Fast / Mini",
       "description": "5 is a 30B dense, open-weight multimodal model from Meta Superintelligence Labs, built for agentic and coding workflows that run locally on a single consumer GPU. Compared with.",
       "created": 1797630757,
-      "inputPer1M": 0.3,
+      "inputPer1M": 0.29,
       "outputPer1M": 1.2,
-      "cacheReadPer1M": 0.04,
+      "cacheReadPer1M": 0.039,
       "cacheWritePer1M": null,
-      "blendedPer1M": 0.525,
+      "blendedPer1M": 0.5175,
       "isFree": false,
-      "contextWindow": 1048576,
-      "maxOutput": 943718,
+      "contextWindow": 262144,
+      "maxOutput": 65536,
       "inputModalities": [
         "text",
         "image",
@@ -2152,9 +2153,10 @@
       "consecutiveFailures": 0,
       "aaIntelligenceIndex": 31,
       "codingScore": 36,
-      "endpointCount": 4,
+      "endpointCount": 5,
       "providerNames": [
         "Io Net",
+        "Chutes",
         "PrimeIntellect",
         "DeepInfra",
         "Inworld"
@@ -2162,11 +2164,11 @@
       "uptime1d": 100,
       "uptime30m": 100,
       "supportsImplicitCaching": true,
-      "prominenceScore": 42,
+      "prominenceScore": 43,
       "valueScore": 51,
       "voiceReady": false,
       "telemetryStatus": "synced",
-      "lastSynced": "2026-12-26"
+      "lastSynced": "2026-12-27"
     },
     {
       "slug": "minimax-m3",
@@ -2228,7 +2230,7 @@
       "valueScore": 72,
       "voiceReady": false,
       "telemetryStatus": "synced",
-      "lastSynced": "2026-12-26"
+      "lastSynced": "2026-12-27"
     },
     {
       "slug": "mistral-5-nano",
@@ -2279,14 +2281,14 @@
       "providerNames": [
         "Mistral"
       ],
-      "uptime1d": 100,
+      "uptime1d": 99.79,
       "uptime30m": 100,
       "supportsImplicitCaching": true,
       "prominenceScore": 41,
       "valueScore": 65,
       "voiceReady": false,
       "telemetryStatus": "synced",
-      "lastSynced": "2026-12-26"
+      "lastSynced": "2026-12-27"
     },
     {
       "slug": "muse-spark-1-3",
@@ -2348,7 +2350,7 @@
       "valueScore": 42,
       "voiceReady": false,
       "telemetryStatus": "synced",
-      "lastSynced": "2026-12-26"
+      "lastSynced": "2026-12-27"
     },
     {
       "slug": "qwen3-8-2-4t-a95b",
@@ -2407,7 +2409,7 @@
       "valueScore": 32,
       "voiceReady": false,
       "telemetryStatus": "synced",
-      "lastSynced": "2026-12-26"
+      "lastSynced": "2026-12-27"
     },
     {
       "slug": "qwen4-35b-a3b",
@@ -2450,9 +2452,9 @@
       "probeSource": "cliproxy-snapshot",
       "probeModelId": "qwen4-35b-a3b",
       "measuredAt": null,
-      "lastAttemptedAt": "2026-12-26T22:30:46.848Z",
+      "lastAttemptedAt": "2026-12-27T22:30:43.607Z",
       "lastSucceededAt": null,
-      "consecutiveFailures": 3,
+      "consecutiveFailures": 4,
       "aaIntelligenceIndex": 24,
       "codingScore": null,
       "endpointCount": 19,
@@ -2460,10 +2462,9 @@
         "Venice",
         "Darkbloom",
         "Wafer",
-        "PrimeIntellect",
-        "Chutes",
-        "Pearl Research",
         "Io Net",
+        "PrimeIntellect",
+        "Pearl Research",
         "Featherless",
         "NextBit",
         "DekaLLM",
@@ -2473,7 +2474,8 @@
         "Modal",
         "Morph",
         "AkashML",
-        "Alibaba"
+        "Alibaba",
+        "Chutes"
       ],
       "uptime1d": 100,
       "uptime30m": 100,
@@ -2482,7 +2484,7 @@
       "valueScore": 54,
       "voiceReady": false,
       "telemetryStatus": "synced",
-      "lastSynced": "2026-12-26"
+      "lastSynced": "2026-12-27"
     },
     {
       "slug": "intellect-4",
@@ -2539,7 +2541,7 @@
       "valueScore": 89,
       "voiceReady": false,
       "telemetryStatus": "synced",
-      "lastSynced": "2026-12-26"
+      "lastSynced": "2026-12-27"
     },
     {
       "slug": "glm-5-3-flash",
@@ -2576,39 +2578,40 @@
       "tokensPerSec": null,
       "p50TokPerSec": 970.2,
       "sampleCount": 1,
-      "successRate": 0.125,
+      "successRate": 0.111,
       "tokensEstimated": null,
       "probeStatus": "failed",
       "probeSource": "cliproxy-snapshot",
       "probeModelId": "z-ai/glm-5.3-flash",
       "measuredAt": null,
-      "lastAttemptedAt": "2026-12-26T22:30:47.878Z",
+      "lastAttemptedAt": "2026-12-27T22:30:43.688Z",
       "lastSucceededAt": "2026-12-25T20:01:03.315Z",
-      "consecutiveFailures": 3,
+      "consecutiveFailures": 4,
       "aaIntelligenceIndex": 26,
       "codingScore": 37,
       "endpointCount": 47,
       "providerNames": [
         "Fireworks",
         "Wafer",
-        "OpenInference",
         "Pareto Inference",
         "Pearl Research",
         "Cohere",
         "KT",
         "Near AI",
         "DigitalOcean",
+        "StreamLake",
         "Doubleword",
+        "OpenInference",
         "SiliconFlow",
         "DekaLLM",
         "Particle AI",
+        "BaseTen",
         "CoreWeave",
         "Mistral",
         "Hyperbolic",
         "River",
         "Crusoe",
         "Inworld",
-        "StreamLake",
         "InferenceNet",
         "Ionstream",
         "Makora",
@@ -2622,7 +2625,6 @@
         "Z.AI",
         "Inceptron",
         "Sail Research",
-        "BaseTen",
         "Reka"
       ],
       "uptime1d": 100,
@@ -2632,7 +2634,7 @@
       "valueScore": 54,
       "voiceReady": false,
       "telemetryStatus": "synced",
-      "lastSynced": "2026-12-26"
+      "lastSynced": "2026-12-27"
     },
     {
       "slug": "grok-4-20",
@@ -2691,7 +2693,7 @@
       "valueScore": 48,
       "voiceReady": false,
       "telemetryStatus": "synced",
-      "lastSynced": "2026-12-26"
+      "lastSynced": "2026-12-27"
     },
     {
       "slug": "grok-4-3",
@@ -2728,15 +2730,15 @@
       "tokensPerSec": null,
       "p50TokPerSec": 133,
       "sampleCount": 6,
-      "successRate": 0.75,
+      "successRate": 0.667,
       "tokensEstimated": null,
       "probeStatus": "failed",
       "probeSource": "cliproxy-snapshot",
       "probeModelId": "grok-4.3",
       "measuredAt": null,
-      "lastAttemptedAt": "2026-12-26T22:30:50.425Z",
+      "lastAttemptedAt": "2026-12-27T22:30:44.132Z",
       "lastSucceededAt": "2026-12-25T20:03:47.931Z",
-      "consecutiveFailures": 2,
+      "consecutiveFailures": 3,
       "aaIntelligenceIndex": null,
       "codingScore": null,
       "endpointCount": 4,
@@ -2750,7 +2752,7 @@
       "valueScore": 48,
       "voiceReady": false,
       "telemetryStatus": "synced",
-      "lastSynced": "2026-12-26"
+      "lastSynced": "2026-12-27"
     },
     {
       "slug": "qwen3-8-max-prime",
@@ -2809,7 +2811,7 @@
       "valueScore": 17,
       "voiceReady": false,
       "telemetryStatus": "synced",
-      "lastSynced": "2026-12-26"
+      "lastSynced": "2026-12-27"
     },
     {
       "slug": "deepseek-r1-0528",
@@ -2869,7 +2871,7 @@
       "valueScore": 61,
       "voiceReady": false,
       "telemetryStatus": "synced",
-      "lastSynced": "2026-12-26"
+      "lastSynced": "2026-12-27"
     },
     {
       "slug": "gpt-5-3-codex",
@@ -2929,7 +2931,7 @@
       "valueScore": 22,
       "voiceReady": false,
       "telemetryStatus": "synced",
-      "lastSynced": "2026-12-26"
+      "lastSynced": "2026-12-27"
     },
     {
       "slug": "claude-mythos-5-2",
@@ -2986,7 +2988,7 @@
       "valueScore": 0,
       "voiceReady": false,
       "telemetryStatus": "synced",
-      "lastSynced": "2026-12-26"
+      "lastSynced": "2026-12-27"
     },
     {
       "slug": "mistral-medium-3-5",
@@ -3045,7 +3047,7 @@
       "valueScore": 32,
       "voiceReady": false,
       "telemetryStatus": "synced",
-      "lastSynced": "2026-12-26"
+      "lastSynced": "2026-12-27"
     },
     {
       "slug": "qwen3-coder-next",
@@ -3103,69 +3105,7 @@
       "valueScore": 83,
       "voiceReady": false,
       "telemetryStatus": "synced",
-      "lastSynced": "2026-12-26"
-    },
-    {
-      "slug": "gemini-3-8-flash",
-      "name": "Gemini 3.8 Flash",
-      "provider": "Google",
-      "providerSlug": "google",
-      "openrouterId": "google/gemini-3.8-flash",
-      "tier": "Fast / Mini",
-      "description": "7 Flash across software engineering, agentic tasks, and multi-step reasoning.",
-      "created": 1788362056,
-      "inputPer1M": 0.825,
-      "outputPer1M": 4.125,
-      "cacheReadPer1M": 0.0825,
-      "cacheWritePer1M": 0.0417,
-      "blendedPer1M": 1.65,
-      "isFree": false,
-      "contextWindow": 1048576,
-      "maxOutput": 65536,
-      "inputModalities": [
-        "text",
-        "image",
-        "video",
-        "file",
-        "audio"
-      ],
-      "outputModalities": [
-        "text"
-      ],
-      "isOpenWeight": false,
-      "supportsTools": true,
-      "supportsReasoning": true,
-      "isReasoningMandatory": true,
-      "snapshotTtftMs": 14656,
-      "p50TtftMs": 13273,
-      "p95TtftMs": 14518,
-      "tokensPerSec": 273.3,
-      "p50TokPerSec": 370.6,
-      "sampleCount": 2,
-      "successRate": 0.25,
-      "tokensEstimated": true,
-      "probeStatus": "fresh",
-      "probeSource": "cliproxy-snapshot",
-      "probeModelId": "gemini-3.8-flash",
-      "measuredAt": "2026-12-26T22:31:09.306Z",
-      "lastAttemptedAt": "2026-12-26T22:30:52.074Z",
-      "lastSucceededAt": "2026-12-26T22:31:09.306Z",
-      "consecutiveFailures": 0,
-      "aaIntelligenceIndex": null,
-      "codingScore": null,
-      "endpointCount": 6,
-      "providerNames": [
-        "Google AI Studio",
-        "Google"
-      ],
-      "uptime1d": 100,
-      "uptime30m": 100,
-      "supportsImplicitCaching": false,
-      "prominenceScore": 33,
-      "valueScore": 37,
-      "voiceReady": false,
-      "telemetryStatus": "live",
-      "lastSynced": "2026-12-26"
+      "lastSynced": "2026-12-27"
     },
     {
       "slug": "gemini-3-5-flash-lite",
@@ -3198,20 +3138,20 @@
       "supportsTools": true,
       "supportsReasoning": true,
       "isReasoningMandatory": true,
-      "snapshotTtftMs": 933,
-      "p50TtftMs": 2737,
-      "p95TtftMs": 4298,
-      "tokensPerSec": 175.9,
-      "p50TokPerSec": 195.9,
-      "sampleCount": 8,
+      "snapshotTtftMs": 1129,
+      "p50TtftMs": 2735,
+      "p95TtftMs": 4248,
+      "tokensPerSec": 212.6,
+      "p50TokPerSec": 211.2,
+      "sampleCount": 9,
       "successRate": 1,
       "tokensEstimated": false,
       "probeStatus": "fresh",
       "probeSource": "cliproxy-snapshot",
       "probeModelId": "gemini-3.5-flash-lite",
-      "measuredAt": "2026-12-26T22:30:52.074Z",
-      "lastAttemptedAt": "2026-12-26T22:30:50.815Z",
-      "lastSucceededAt": "2026-12-26T22:30:52.074Z",
+      "measuredAt": "2026-12-27T22:30:48.256Z",
+      "lastAttemptedAt": "2026-12-27T22:30:46.850Z",
+      "lastSucceededAt": "2026-12-27T22:30:48.256Z",
       "consecutiveFailures": 0,
       "aaIntelligenceIndex": null,
       "codingScore": null,
@@ -3224,10 +3164,10 @@
       "uptime30m": 100,
       "supportsImplicitCaching": false,
       "prominenceScore": 32,
-      "valueScore": 55,
+      "valueScore": 52,
       "voiceReady": false,
       "telemetryStatus": "live",
-      "lastSynced": "2026-12-26"
+      "lastSynced": "2026-12-27"
     },
     {
       "slug": "codestral-2508",
@@ -3279,13 +3219,13 @@
         "Mistral"
       ],
       "uptime1d": 100,
-      "uptime30m": 100,
+      "uptime30m": null,
       "supportsImplicitCaching": true,
       "prominenceScore": 30,
       "valueScore": 75,
       "voiceReady": false,
       "telemetryStatus": "synced",
-      "lastSynced": "2026-12-26"
+      "lastSynced": "2026-12-27"
     },
     {
       "slug": "gemini-3-1-flash-lite",
@@ -3318,20 +3258,20 @@
       "supportsTools": true,
       "supportsReasoning": true,
       "isReasoningMandatory": false,
-      "snapshotTtftMs": 989,
-      "p50TtftMs": 2791,
-      "p95TtftMs": 3147,
-      "tokensPerSec": 166.7,
-      "p50TokPerSec": 177.6,
-      "sampleCount": 8,
+      "snapshotTtftMs": 1084,
+      "p50TtftMs": 2778,
+      "p95TtftMs": 3146,
+      "tokensPerSec": 189.4,
+      "p50TokPerSec": 180.5,
+      "sampleCount": 9,
       "successRate": 1,
       "tokensEstimated": false,
       "probeStatus": "fresh",
       "probeSource": "cliproxy-snapshot",
       "probeModelId": "gemini-3.1-flash-lite",
-      "measuredAt": "2026-12-26T22:30:53.109Z",
-      "lastAttemptedAt": "2026-12-26T22:30:51.770Z",
-      "lastSucceededAt": "2026-12-26T22:30:53.109Z",
+      "measuredAt": "2026-12-27T22:30:49.632Z",
+      "lastAttemptedAt": "2026-12-27T22:30:48.256Z",
+      "lastSucceededAt": "2026-12-27T22:30:49.632Z",
       "consecutiveFailures": 0,
       "aaIntelligenceIndex": null,
       "codingScore": null,
@@ -3344,10 +3284,10 @@
       "uptime30m": 100,
       "supportsImplicitCaching": false,
       "prominenceScore": 30,
-      "valueScore": 60,
+      "valueScore": 58,
       "voiceReady": true,
       "telemetryStatus": "live",
-      "lastSynced": "2026-12-26"
+      "lastSynced": "2026-12-27"
     },
     {
       "slug": "llama-4-maverick",
@@ -3405,7 +3345,7 @@
       "valueScore": 73,
       "voiceReady": false,
       "telemetryStatus": "synced",
-      "lastSynced": "2026-12-26"
+      "lastSynced": "2026-12-27"
     },
     {
       "slug": "minimax-m3-1-flash",
@@ -3453,13 +3393,12 @@
       "consecutiveFailures": 0,
       "aaIntelligenceIndex": null,
       "codingScore": null,
-      "endpointCount": 12,
+      "endpointCount": 11,
       "providerNames": [
         "Minimax",
         "ModelRun",
         "Venice",
         "Doubleword",
-        "Inworld",
         "Fireworks",
         "InferenceNet",
         "DigitalOcean",
@@ -3474,7 +3413,7 @@
       "valueScore": 92,
       "voiceReady": false,
       "telemetryStatus": "synced",
-      "lastSynced": "2026-12-26"
+      "lastSynced": "2026-12-27"
     },
     {
       "slug": "nemotron-3-5-super-vl",
@@ -3540,7 +3479,7 @@
       "valueScore": 38,
       "voiceReady": false,
       "telemetryStatus": "synced",
-      "lastSynced": "2026-12-26"
+      "lastSynced": "2026-12-27"
     },
     {
       "slug": "deepseek-v4-flash-0731",
@@ -3608,7 +3547,69 @@
       "valueScore": 94,
       "voiceReady": false,
       "telemetryStatus": "synced",
-      "lastSynced": "2026-12-26"
+      "lastSynced": "2026-12-27"
+    },
+    {
+      "slug": "gemini-3-8-flash",
+      "name": "Gemini 3.8 Flash",
+      "provider": "Google",
+      "providerSlug": "google",
+      "openrouterId": "google/gemini-3.8-flash",
+      "tier": "Fast / Mini",
+      "description": "7 Flash across software engineering, agentic tasks, and multi-step reasoning.",
+      "created": 1788362056,
+      "inputPer1M": 0.825,
+      "outputPer1M": 4.125,
+      "cacheReadPer1M": 0.0825,
+      "cacheWritePer1M": 0.0417,
+      "blendedPer1M": 1.65,
+      "isFree": false,
+      "contextWindow": 1048576,
+      "maxOutput": 65536,
+      "inputModalities": [
+        "text",
+        "image",
+        "video",
+        "file",
+        "audio"
+      ],
+      "outputModalities": [
+        "text"
+      ],
+      "isOpenWeight": false,
+      "supportsTools": true,
+      "supportsReasoning": true,
+      "isReasoningMandatory": true,
+      "snapshotTtftMs": null,
+      "p50TtftMs": 13273,
+      "p95TtftMs": 14518,
+      "tokensPerSec": null,
+      "p50TokPerSec": 370.6,
+      "sampleCount": 2,
+      "successRate": 0.222,
+      "tokensEstimated": null,
+      "probeStatus": "failed",
+      "probeSource": "cliproxy-snapshot",
+      "probeModelId": "gemini-3.8-flash",
+      "measuredAt": null,
+      "lastAttemptedAt": "2026-12-27T22:30:44.468Z",
+      "lastSucceededAt": "2026-12-26T22:31:09.306Z",
+      "consecutiveFailures": 1,
+      "aaIntelligenceIndex": null,
+      "codingScore": null,
+      "endpointCount": 6,
+      "providerNames": [
+        "Google AI Studio",
+        "Google"
+      ],
+      "uptime1d": 100,
+      "uptime30m": 100,
+      "supportsImplicitCaching": false,
+      "prominenceScore": 27,
+      "valueScore": 46,
+      "voiceReady": false,
+      "telemetryStatus": "synced",
+      "lastSynced": "2026-12-27"
     },
     {
       "slug": "nemotron-3-5-lightning",
@@ -3668,7 +3669,7 @@
       "valueScore": 97,
       "voiceReady": false,
       "telemetryStatus": "synced",
-      "lastSynced": "2026-12-26"
+      "lastSynced": "2026-12-27"
     },
     {
       "slug": "lfm-3-1-7b",
@@ -3725,7 +3726,7 @@
       "valueScore": 93,
       "voiceReady": false,
       "telemetryStatus": "synced",
-      "lastSynced": "2026-12-26"
+      "lastSynced": "2026-12-27"
     },
     {
       "slug": "qwen3-8-flash",
@@ -3784,7 +3785,7 @@
       "valueScore": 86,
       "voiceReady": false,
       "telemetryStatus": "synced",
-      "lastSynced": "2026-12-26"
+      "lastSynced": "2026-12-27"
     },
     {
       "slug": "gpt-5-4-mini",
@@ -3844,7 +3845,7 @@
       "valueScore": 46,
       "voiceReady": false,
       "telemetryStatus": "synced",
-      "lastSynced": "2026-12-26"
+      "lastSynced": "2026-12-27"
     },
     {
       "slug": "lfm-2-5-24b-a2b",
@@ -3894,14 +3895,14 @@
       "providerNames": [
         "Liquid"
       ],
-      "uptime1d": null,
-      "uptime30m": null,
+      "uptime1d": 100,
+      "uptime30m": 100,
       "supportsImplicitCaching": true,
       "prominenceScore": 21,
       "valueScore": 87,
       "voiceReady": false,
       "telemetryStatus": "synced",
-      "lastSynced": "2026-12-26"
+      "lastSynced": "2026-12-27"
     },
     {
       "slug": "nemotron-3-ultra",
@@ -3961,7 +3962,7 @@
       "valueScore": 72,
       "voiceReady": false,
       "telemetryStatus": "synced",
-      "lastSynced": "2026-12-26"
+      "lastSynced": "2026-12-27"
     },
     {
       "slug": "nemotron-3-5-super-vl-free",
@@ -4013,14 +4014,14 @@
       "providerNames": [
         "Nvidia"
       ],
-      "uptime1d": 97.5,
+      "uptime1d": 98.26,
       "uptime30m": 100,
       "supportsImplicitCaching": false,
       "prominenceScore": 20,
       "valueScore": 44,
       "voiceReady": false,
       "telemetryStatus": "synced",
-      "lastSynced": "2026-12-26"
+      "lastSynced": "2026-12-27"
     },
     {
       "slug": "gpt-5-4-nano",
@@ -4080,7 +4081,7 @@
       "valueScore": 75,
       "voiceReady": false,
       "telemetryStatus": "synced",
-      "lastSynced": "2026-12-26"
+      "lastSynced": "2026-12-27"
     },
     {
       "slug": "gemma-4-31b-it",
@@ -4131,12 +4132,12 @@
       "endpointCount": 22,
       "providerNames": [
         "PrimeIntellect",
+        "Chutes",
         "OpenInference",
         "KT",
         "CoreWeave",
         "Featherless",
         "Inworld",
-        "Chutes",
         "NextBit",
         "ModelRun",
         "DeepInfra",
@@ -4157,7 +4158,7 @@
       "valueScore": 95,
       "voiceReady": false,
       "telemetryStatus": "synced",
-      "lastSynced": "2026-12-26"
+      "lastSynced": "2026-12-27"
     },
     {
       "slug": "intellect-4-free",
@@ -4207,14 +4208,14 @@
       "providerNames": [
         "PrimeIntellect"
       ],
-      "uptime1d": 100,
+      "uptime1d": 99.65,
       "uptime30m": 100,
       "supportsImplicitCaching": false,
       "prominenceScore": 18,
       "valueScore": 100,
       "voiceReady": false,
       "telemetryStatus": "synced",
-      "lastSynced": "2026-12-26"
+      "lastSynced": "2026-12-27"
     },
     {
       "slug": "flint-v1-1-free",
@@ -4264,14 +4265,14 @@
       "providerNames": [
         "Recursive"
       ],
-      "uptime1d": 87.92,
+      "uptime1d": 96.74,
       "uptime30m": 100,
       "supportsImplicitCaching": false,
       "prominenceScore": 17,
       "valueScore": 100,
       "voiceReady": false,
       "telemetryStatus": "synced",
-      "lastSynced": "2026-12-26"
+      "lastSynced": "2026-12-27"
     },
     {
       "slug": "lfm-3-1-7b-free",
@@ -4321,14 +4322,14 @@
       "providerNames": [
         "Liquid"
       ],
-      "uptime1d": 100,
+      "uptime1d": 99.38,
       "uptime30m": 100,
       "supportsImplicitCaching": false,
       "prominenceScore": 17,
       "valueScore": 100,
       "voiceReady": false,
       "telemetryStatus": "synced",
-      "lastSynced": "2026-12-26"
+      "lastSynced": "2026-12-27"
     },
     {
       "slug": "llama-4-scout",
@@ -4386,7 +4387,7 @@
       "valueScore": 90,
       "voiceReady": false,
       "telemetryStatus": "synced",
-      "lastSynced": "2026-12-26"
+      "lastSynced": "2026-12-27"
     },
     {
       "slug": "particle-1-free",
@@ -4444,7 +4445,7 @@
       "valueScore": 100,
       "voiceReady": false,
       "telemetryStatus": "synced",
-      "lastSynced": "2026-12-26"
+      "lastSynced": "2026-12-27"
     },
     {
       "slug": "toolcall-free",
@@ -4494,14 +4495,14 @@
       "providerNames": [
         "ScaleDown"
       ],
-      "uptime1d": 81.73,
+      "uptime1d": 0,
       "uptime30m": 0,
       "supportsImplicitCaching": false,
       "prominenceScore": 17,
       "valueScore": 100,
       "voiceReady": false,
       "telemetryStatus": "synced",
-      "lastSynced": "2026-12-26"
+      "lastSynced": "2026-12-27"
     },
     {
       "slug": "gpt-oss-120b",
@@ -4556,10 +4557,10 @@
         "Crusoe",
         "DigitalOcean",
         "BaseTen",
-        "Chutes",
         "Google",
         "Parasail",
         "PrimeIntellect",
+        "Chutes",
         "SambaNova",
         "Amazon Bedrock",
         "SiliconFlow",
@@ -4573,7 +4574,7 @@
       "valueScore": 90,
       "voiceReady": false,
       "telemetryStatus": "synced",
-      "lastSynced": "2026-12-26"
+      "lastSynced": "2026-12-27"
     },
     {
       "slug": "gpt-oss-20b",
@@ -4638,7 +4639,7 @@
       "valueScore": 97,
       "voiceReady": false,
       "telemetryStatus": "synced",
-      "lastSynced": "2026-12-26"
+      "lastSynced": "2026-12-27"
     },
     {
       "slug": "glm-5-3-free",
@@ -4695,7 +4696,7 @@
       "valueScore": 100,
       "voiceReady": false,
       "telemetryStatus": "synced",
-      "lastSynced": "2026-12-26"
+      "lastSynced": "2026-12-27"
     },
     {
       "slug": "nemotron-3-5-lightning-free",
@@ -4752,7 +4753,7 @@
       "valueScore": 100,
       "voiceReady": false,
       "telemetryStatus": "synced",
-      "lastSynced": "2026-12-26"
+      "lastSynced": "2026-12-27"
     },
     {
       "slug": "nemotron-3-ultra-free",
@@ -4809,7 +4810,7 @@
       "valueScore": 100,
       "voiceReady": false,
       "telemetryStatus": "synced",
-      "lastSynced": "2026-12-26"
+      "lastSynced": "2026-12-27"
     },
     {
       "slug": "nova-2-lite-v1",
@@ -4862,14 +4863,14 @@
       "providerNames": [
         "Amazon Bedrock"
       ],
-      "uptime1d": 99.91,
+      "uptime1d": 100,
       "uptime30m": 100,
       "supportsImplicitCaching": false,
       "prominenceScore": 13,
       "valueScore": 60,
       "voiceReady": false,
       "telemetryStatus": "synced",
-      "lastSynced": "2026-12-26"
+      "lastSynced": "2026-12-27"
     },
     {
       "slug": "nova-micro-v1",
@@ -4926,7 +4927,7 @@
       "valueScore": 96,
       "voiceReady": false,
       "telemetryStatus": "synced",
-      "lastSynced": "2026-12-26"
+      "lastSynced": "2026-12-27"
     },
     {
       "slug": "nemotron-3-nano-omni-free",
@@ -4979,14 +4980,14 @@
       "providerNames": [
         "Nvidia"
       ],
-      "uptime1d": 95.9,
+      "uptime1d": 99.86,
       "uptime30m": 100,
       "supportsImplicitCaching": false,
       "prominenceScore": 12,
       "valueScore": 100,
       "voiceReady": false,
       "telemetryStatus": "synced",
-      "lastSynced": "2026-12-26"
+      "lastSynced": "2026-12-27"
     },
     {
       "slug": "gemma-4-26b-a4b-it-free",
@@ -5045,7 +5046,7 @@
       "valueScore": 100,
       "voiceReady": false,
       "telemetryStatus": "synced",
-      "lastSynced": "2026-12-26"
+      "lastSynced": "2026-12-27"
     },
     {
       "slug": "gemma-4-31b-it-free",
@@ -5104,7 +5105,7 @@
       "valueScore": 100,
       "voiceReady": false,
       "telemetryStatus": "synced",
-      "lastSynced": "2026-12-26"
+      "lastSynced": "2026-12-27"
     }
   ]
 }
