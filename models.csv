@@ -1,61 +1,61 @@
 slug,openrouter_id,name,provider,context_window,input_per_1m_usd,output_per_1m_usd,ttft_ms,p50_ttft_ms,p95_ttft_ms,tok_per_sec,p50_tok_per_sec,sample_count,success_rate,probe_status,url
-claude-opus-5-6,anthropic/claude-opus-5.6,Claude Opus 5.6,Anthropic,1000000,4,20,1602,2961,4514,110.9,109.9,9,1,fresh,https://modelspeeds.com/models/claude-opus-5-6
-gpt-6-3-astra,openai/gpt-6.3-astra,GPT-6.3 Astra,OpenAI,1050000,8,40,5125,6393,8628,98.2,95.3,9,1,fresh,https://modelspeeds.com/models/gpt-6-3-astra
-claude-fable-5-2,anthropic/claude-fable-5.2,Claude Fable 5.2,Anthropic,1000000,8,40,4444,5840,7112,117,126.4,7,0.778,fresh,https://modelspeeds.com/models/claude-fable-5-2
-gemini-4-neon,google/gemini-4-neon,Gemini 4 Neon,Google,1048576,3,15,19785,20131,26661,139.6,258.8,9,1,fresh,https://modelspeeds.com/models/gemini-4-neon
-claude-opus-5-5,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,1000000,4,20,4671,5642,8155,130,132,9,1,fresh,https://modelspeeds.com/models/claude-opus-5-5
-gemini-4-carbon,google/gemini-4-carbon,Gemini 4 Carbon,Google,1048576,4,20,5919,7359,18821,52.9,58.3,9,1,fresh,https://modelspeeds.com/models/gemini-4-carbon
-kimi-k3-1-pro,moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot AI,1048576,0.3,8,,9540,14010,,882.7,4,0.444,failed,https://modelspeeds.com/models/kimi-k3-1-pro
-grok-4-7,x-ai/grok-4.7,Grok 4.7,xAI,500000,2,6,8058,12677,16403,415.1,242.6,9,1,fresh,https://modelspeeds.com/models/grok-4-7
-claude-sonnet-5-6,anthropic/claude-sonnet-5.6,Claude Sonnet 5.6,Anthropic,1000000,2,10,940,2523,9545,144.3,163.7,9,1,fresh,https://modelspeeds.com/models/claude-sonnet-5-6
-minimax-m4,minimax/minimax-m4,MiniMax M4,MiniMax,1000000,0.8,3.1,,3765,3900,,1141.7,2,0.222,failed,https://modelspeeds.com/models/minimax-m4
+claude-opus-5-6,anthropic/claude-opus-5.6,Claude Opus 5.6,Anthropic,1000000,4,20,1815,2961,5674,102.1,108.8,11,1,fresh,https://modelspeeds.com/models/claude-opus-5-6
+gpt-6-3-astra,openai/gpt-6.3-astra,GPT-6.3 Astra,OpenAI,1050000,8,40,5164,5978,8367,100.7,95.3,11,1,fresh,https://modelspeeds.com/models/gpt-6-3-astra
+gemini-4-neon,google/gemini-4-neon,Gemini 4 Neon,Google,1048576,3,15,19721,19785,26461,240.1,258.8,11,1,fresh,https://modelspeeds.com/models/gemini-4-neon
+claude-opus-5-5,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,1000000,4,20,5409,5409,8108,129.2,132,11,1,fresh,https://modelspeeds.com/models/claude-opus-5-5
+gemini-4-carbon,google/gemini-4-carbon,Gemini 4 Carbon,Google,1048576,4,20,5641,6953,17466,74.4,66.4,11,1,fresh,https://modelspeeds.com/models/gemini-4-carbon
+claude-fable-5-2,anthropic/claude-fable-5.2,Claude Fable 5.2,Anthropic,1000000,8,40,,5840,7112,,126.4,7,0.636,failed,https://modelspeeds.com/models/claude-fable-5-2
+kimi-k3-1-pro,moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,Moonshot AI,1048576,0.3,8,,9540,14010,,882.7,4,0.364,failed,https://modelspeeds.com/models/kimi-k3-1-pro
+grok-4-7,x-ai/grok-4.7,Grok 4.7,xAI,500000,2,6,13241,13241,17419,185.8,233.9,11,1,fresh,https://modelspeeds.com/models/grok-4-7
+qwen4-max,qwen/qwen4-max,Qwen4 Max,Qwen,1000000,1.425,4.275,5390,6754,7414,310.7,240,7,0.636,fresh,https://modelspeeds.com/models/qwen4-max
+claude-sonnet-5-6,anthropic/claude-sonnet-5.6,Claude Sonnet 5.6,Anthropic,1000000,2,10,852,2473,8836,177.6,163.7,11,1,fresh,https://modelspeeds.com/models/claude-sonnet-5-6
+minimax-m4,minimax/minimax-m4,MiniMax M4,MiniMax,1000000,0.8,3.1,,3765,3900,,1141.7,2,0.182,failed,https://modelspeeds.com/models/minimax-m4
 glm-5-4,z-ai/glm-5.4,GLM 5.4,Z.ai,1048576,1.4,4.4,,,,,,0,0,failed,https://modelspeeds.com/models/glm-5-4
-deepseek-v4-pro-0813,deepseek/deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,DeepSeek,1048576,1.32,3.96,1813,1847,1878,54.5,58.1,2,0.222,fresh,https://modelspeeds.com/models/deepseek-v4-pro-0813
 ergo-1-0,amazon/ergo-1.0,Amazon Ergo,Amazon,1048568,1,3,,,,,,0,,unmeasured,https://modelspeeds.com/models/ergo-1-0
-kimi-k3,moonshotai/kimi-k3,Kimi K3,Moonshot AI,1048576,0.192,15.9,2012,5573,12555,1219.2,837.8,8,0.889,fresh,https://modelspeeds.com/models/kimi-k3
-gemini-helium,google/gemini-helium,Gemini Helium,Google,1048576,1.5,7.5,14755,13858,28436,413.9,406.7,9,1,fresh,https://modelspeeds.com/models/gemini-helium
-gpt-6-2-sol,openai/gpt-6.2-sol,GPT-6.2 Sol,OpenAI,1050000,2,10,3057,4966,20824,173.9,173.9,9,1,fresh,https://modelspeeds.com/models/gpt-6-2-sol
+kimi-k3,moonshotai/kimi-k3,Kimi K3,Moonshot AI,1048576,0.192,15.9,11207,5924,13087,1600,1339.6,10,0.909,fresh,https://modelspeeds.com/models/kimi-k3
+gemini-helium,google/gemini-helium,Gemini Helium,Google,1048576,1.5,7.5,11521,13250,27085,246.2,406.7,11,1,fresh,https://modelspeeds.com/models/gemini-helium
+gpt-6-2-sol,openai/gpt-6.2-sol,GPT-6.2 Sol,OpenAI,1050000,2,10,3174,3202,18366,178,177.3,11,1,fresh,https://modelspeeds.com/models/gpt-6-2-sol
 kimi-k3-2-flash,moonshotai/kimi-k3.2-flash,Kimi K3.2 Flash,Moonshot AI,1048576,0.3,1.2,,,,,,0,,unmeasured,https://modelspeeds.com/models/kimi-k3-2-flash
 muse-wonder,meta/muse-wonder,Muse Wonder,Meta,1048576,4,20,,,,,,0,,unmeasured,https://modelspeeds.com/models/muse-wonder
-qwen4-max,qwen/qwen4-max,Qwen4 Max,Qwen,1000000,1.425,4.275,,6872,7461,,171.3,5,0.556,failed,https://modelspeeds.com/models/qwen4-max
-claude-sonnet-5-5,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,1000000,2,10,864,2545,8803,116.5,109.1,9,1,fresh,https://modelspeeds.com/models/claude-sonnet-5-5
-gemini-4-hydrogen,google/gemini-4-hydrogen,Gemini 4 Hydrogen,Google,1048576,1.5,7.5,9102,12067,16392,321.1,286.8,9,1,fresh,https://modelspeeds.com/models/gemini-4-hydrogen
-gpt-6-1-terra,openai/gpt-6.1-terra,GPT-6.1 Terra,OpenAI,1050000,1,5,3302,4597,6617,180.9,180.9,9,1,fresh,https://modelspeeds.com/models/gpt-6-1-terra
+claude-sonnet-5-5,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,1000000,2,10,889,889,8770,115.1,111.3,11,1,fresh,https://modelspeeds.com/models/claude-sonnet-5-5
+gemini-4-hydrogen,google/gemini-4-hydrogen,Gemini 4 Hydrogen,Google,1048576,1.5,7.5,10310,11765,16262,338,286.8,11,1,fresh,https://modelspeeds.com/models/gemini-4-hydrogen
+deepseek-v4-pro-0813,deepseek/deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,DeepSeek,1048576,1.32,3.96,,1847,1878,,58.1,2,0.182,failed,https://modelspeeds.com/models/deepseek-v4-pro-0813
+gpt-6-1-terra,openai/gpt-6.1-terra,GPT-6.1 Terra,OpenAI,1050000,1,5,1225,4513,6580,58.8,180.9,11,1,fresh,https://modelspeeds.com/models/gpt-6-1-terra
+mistral-large-4-0,mistralai/mistral-large-4-0,Mistral Large 4,Mistral AI,1048576,0.7,2.1,6021,6823,7544,106.5,123,2,0.182,fresh,https://modelspeeds.com/models/mistral-large-4-0
 gpt-5-5,openai/gpt-5.5,GPT-5.5,OpenAI,1050000,5,30,,,,,,0,,unmeasured,https://modelspeeds.com/models/gpt-5-5
-mistral-large-4-0,mistralai/mistral-large-4-0,Mistral Large 4,Mistral AI,1048576,0.7,2.1,,7624,,,139.4,1,0.111,failed,https://modelspeeds.com/models/mistral-large-4-0
-deepseek-v4-1-flash-1214,deepseek/deepseek-v4.1-flash-1214,DeepSeek V4.1 Flash 1214,DeepSeek,1048576,0.02,0.1,,4666,6166,,1090,4,0.444,failed,https://modelspeeds.com/models/deepseek-v4-1-flash-1214
-claude-haiku-5-5,anthropic/claude-haiku-5.5,Claude Haiku 5.5,Anthropic,1000000,0.1,0.5,648,2523,8755,179.3,199.1,9,1,fresh,https://modelspeeds.com/models/claude-haiku-5-5
-kimi-k2-7-code,moonshotai/kimi-k2.7-code,Kimi K2.7 Code,Moonshot AI,262144,0.63,3.5,1361,3146,5248,50.5,352.4,7,0.778,fresh,https://modelspeeds.com/models/kimi-k2-7-code
+deepseek-v4-1-flash-1214,deepseek/deepseek-v4.1-flash-1214,DeepSeek V4.1 Flash 1214,DeepSeek,1048576,0.015,0.06,4944,4944,6128,360,560,5,0.455,fresh,https://modelspeeds.com/models/deepseek-v4-1-flash-1214
+claude-haiku-5-5,anthropic/claude-haiku-5.5,Claude Haiku 5.5,Anthropic,1000000,0.1,0.5,882,2523,7844,196.9,199.1,11,1,fresh,https://modelspeeds.com/models/claude-haiku-5-5
+qwen4-35b-a3b,qwen/qwen4-35b-a3b,Qwen4 35B A3B,Qwen,1048576,0.06,0.36,8261,5326,7967,70.1,118.3,2,0.333,fresh,https://modelspeeds.com/models/qwen4-35b-a3b
 glm-5-3,z-ai/glm-5.3,GLM 5.3,Z.ai,1048576,0.45,2,,,,,,0,,unmeasured,https://modelspeeds.com/models/glm-5-3
+grok-4-3,x-ai/grok-4.3,Grok 4.3,xAI,1000000,1.25,2.5,10425,13764,19766,100.5,128.9,7,0.636,fresh,https://modelspeeds.com/models/grok-4-3
 muse-ember-1-1,meta/muse-ember-1.1,Muse Ember 1.1,Meta,1048576,0.07,0.35,,,,,,0,,unmeasured,https://modelspeeds.com/models/muse-ember-1-1
-gpt-6-luna,openai/gpt-6-luna,GPT-6 Luna,OpenAI,1050000,0.1,0.5,981,2662,5452,59.4,60.4,9,1,fresh,https://modelspeeds.com/models/gpt-6-luna
+muse-glimmer-1-5,meta/muse-glimmer-1.5,Muse Glimmer 1.5,Meta,1048576,0.3,1.2,,,,,,0,,unmeasured,https://modelspeeds.com/models/muse-glimmer-1-5
+gpt-6-luna,openai/gpt-6-luna,GPT-6 Luna,OpenAI,1050000,0.1,0.5,837,981,5165,60.3,60.3,11,1,fresh,https://modelspeeds.com/models/gpt-6-luna
 gpt-6-2-astra-pro,openai/gpt-6.2-astra-pro,GPT-6.2 Astra Pro,OpenAI,1050000,8,40,,,,,,0,,unmeasured,https://modelspeeds.com/models/gpt-6-2-astra-pro
 mistral-5-flash,mistralai/mistral-5-flash,Mistral 5 Flash,Mistral AI,1048576,0.084,0.24,,,,,,0,,unmeasured,https://modelspeeds.com/models/mistral-5-flash
-muse-glimmer-1-5,meta/muse-glimmer-1.5,Muse Glimmer 1.5,Meta,262144,0.29,1.2,,,,,,0,,unmeasured,https://modelspeeds.com/models/muse-glimmer-1-5
+kimi-k2-7-code,moonshotai/kimi-k2.7-code,Kimi K2.7 Code,Moonshot AI,262144,0.63,3.5,,2373,5243,,207.6,8,0.727,failed,https://modelspeeds.com/models/kimi-k2-7-code
 minimax-m3,minimax/minimax-m3,MiniMax M3,MiniMax,524288,0.3,1.2,,,,,,0,,unmeasured,https://modelspeeds.com/models/minimax-m3
 mistral-5-nano,mistralai/mistral-5-nano,Mistral 5 Nano,Mistral AI,1048576,0.042,0.12,,,,,,0,,unmeasured,https://modelspeeds.com/models/mistral-5-nano
 muse-spark-1-3,meta/muse-spark-1.3,Muse Spark 1.3,Meta,1048576,1.25,4.25,,,,,,0,,unmeasured,https://modelspeeds.com/models/muse-spark-1-3
 qwen3-8-2-4t-a95b,qwen/qwen3.8-2.4t-a95b,Qwen3.8 2.4T A95B,Qwen,1000000,2,6,,,,,,0,,unmeasured,https://modelspeeds.com/models/qwen3-8-2-4t-a95b
-qwen4-35b-a3b,qwen/qwen4-35b-a3b,Qwen4 35B A3B,Qwen,500000,0.02,0.15,,,,,,0,0,failed,https://modelspeeds.com/models/qwen4-35b-a3b
 intellect-4,prime-intellect/intellect-4,INTELLECT-4,Prime Intellect,1048576,0.1,0.4,,,,,,0,,unmeasured,https://modelspeeds.com/models/intellect-4
-glm-5-3-flash,z-ai/glm-5.3-flash,GLM 5.3 Flash,Z.ai,1048576,0.075,0.25,,5381,,,970.2,1,0.111,failed,https://modelspeeds.com/models/glm-5-3-flash
+glm-5-3-flash,z-ai/glm-5.3-flash,GLM 5.3 Flash,Z.ai,1048576,0.075,0.25,,5381,,,970.2,1,0.091,failed,https://modelspeeds.com/models/glm-5-3-flash
 grok-4-20,x-ai/grok-4.20,Grok 4.20,xAI,2000000,1.25,2.5,,,,,,0,,unmeasured,https://modelspeeds.com/models/grok-4-20
-grok-4-3,x-ai/grok-4.3,Grok 4.3,xAI,1000000,1.25,2.5,,14324,20004,,133,6,0.667,failed,https://modelspeeds.com/models/grok-4-3
 qwen3-8-max-prime,qwen/qwen3.8-max-prime,Qwen3.8 Max Prime,Qwen,1000000,4,12,,,,,,0,,unmeasured,https://modelspeeds.com/models/qwen3-8-max-prime
 deepseek-r1-0528,deepseek/deepseek-r1-0528,DeepSeek R1 0528,DeepSeek,163840,0.5,2.15,,,,,,0,,unmeasured,https://modelspeeds.com/models/deepseek-r1-0528
 gpt-5-3-codex,openai/gpt-5.3-codex,GPT-5.3-Codex,OpenAI,400000,1.75,14,,,,,,0,,unmeasured,https://modelspeeds.com/models/gpt-5-3-codex
 claude-mythos-5-2,anthropic/claude-mythos-5.2,Claude Mythos 5.2,Anthropic,1000000,8,40,,,,,,0,,unmeasured,https://modelspeeds.com/models/claude-mythos-5-2
 mistral-medium-3-5,mistralai/mistral-medium-3-5,Mistral Medium 3.5,Mistral AI,262144,1.5,7.5,,,,,,0,,unmeasured,https://modelspeeds.com/models/mistral-medium-3-5
 qwen3-coder-next,qwen/qwen3-coder-next,Qwen3 Coder Next,Qwen,262144,0.12,0.8,,,,,,0,,unmeasured,https://modelspeeds.com/models/qwen3-coder-next
-gemini-3-5-flash-lite,google/gemini-3.5-flash-lite,Gemini 3.5 Flash Lite,Google,1048576,0.3,2.5,1129,2735,4248,212.6,211.2,9,1,fresh,https://modelspeeds.com/models/gemini-3-5-flash-lite
+gemini-3-8-flash,google/gemini-3.8-flash,Gemini 3.8 Flash,Google,1048576,0.825,4.125,11623,12156,14321,611.8,472.3,4,0.364,fresh,https://modelspeeds.com/models/gemini-3-8-flash
+gemini-3-5-flash-lite,google/gemini-3.5-flash-lite,Gemini 3.5 Flash Lite,Google,1048576,0.3,2.5,1225,2735,4806,192.6,211.2,11,1,fresh,https://modelspeeds.com/models/gemini-3-5-flash-lite
 codestral-2508,mistralai/codestral-2508,Codestral 2508,Mistral AI,256000,0.3,0.9,,,,,,0,,unmeasured,https://modelspeeds.com/models/codestral-2508
-gemini-3-1-flash-lite,google/gemini-3.1-flash-lite,Gemini 3.1 Flash Lite,Google,1048576,0.25,1.5,1084,2778,3146,189.4,180.5,9,1,fresh,https://modelspeeds.com/models/gemini-3-1-flash-lite
+gemini-3-1-flash-lite,google/gemini-3.1-flash-lite,Gemini 3.1 Flash Lite,Google,1048576,0.25,1.5,1117,1153,3145,162.2,174.6,11,1,fresh,https://modelspeeds.com/models/gemini-3-1-flash-lite
 llama-4-maverick,meta-llama/llama-4-maverick,Llama 4 Maverick,Meta,524288,0.35,1,,,,,,0,,unmeasured,https://modelspeeds.com/models/llama-4-maverick
 minimax-m3-1-flash,minimax/minimax-m3.1-flash,MiniMax M3.1 Flash,MiniMax,1048576,0.075,0.3,,,,,,0,,unmeasured,https://modelspeeds.com/models/minimax-m3-1-flash
 nemotron-3-5-super-vl,nvidia/nemotron-3.5-super-vl,Nemotron 3.5 Super VL,NVIDIA,1048576,0.15,0.47,,,,,,0,,unmeasured,https://modelspeeds.com/models/nemotron-3-5-super-vl
 deepseek-v4-flash-0731,deepseek/deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepSeek,1048576,0.06,0.18,,,,,,0,,unmeasured,https://modelspeeds.com/models/deepseek-v4-flash-0731
-gemini-3-8-flash,google/gemini-3.8-flash,Gemini 3.8 Flash,Google,1048576,0.825,4.125,,13273,14518,,370.6,2,0.222,failed,https://modelspeeds.com/models/gemini-3-8-flash
-nemotron-3-5-lightning,nvidia/nemotron-3.5-lightning,Nemotron 3.5 Lightning,NVIDIA,262144,0.025,0.1,,,,,,0,,unmeasured,https://modelspeeds.com/models/nemotron-3-5-lightning
+nemotron-3-5-lightning,nvidia/nemotron-3.5-lightning,Nemotron 3.5 Lightning,NVIDIA,262144,0.05,0.16,,,,,,0,,unmeasured,https://modelspeeds.com/models/nemotron-3-5-lightning
 lfm-3-1-7b,liquid/lfm-3-1.7b,LFM3-1.7B,Liquid AI,262144,0.08,0.2,,,,,,0,,unmeasured,https://modelspeeds.com/models/lfm-3-1-7b
 qwen3-8-flash,qwen/qwen3.8-flash,Qwen3.8 Flash,Qwen,1000000,0.15,0.47,,,,,,0,,unmeasured,https://modelspeeds.com/models/qwen3-8-flash
 gpt-5-4-mini,openai/gpt-5.4-mini,GPT-5.4 Mini,OpenAI,400000,0.75,4.5,,,,,,0,,unmeasured,https://modelspeeds.com/models/gpt-5-4-mini
@@ -63,7 +63,7 @@ lfm-2-5-24b-a2b,liquid/lfm-2.5-24b-a2b,LFM2.5-24B-A2B,Liquid AI,128000,0.05,0.7,
 nemotron-3-ultra,nvidia/nemotron-3-ultra-550b-a55b,Nemotron 3 Ultra,NVIDIA,262144,0.3,1.2,,,,,,0,,unmeasured,https://modelspeeds.com/models/nemotron-3-ultra
 nemotron-3-5-super-vl-free,nvidia/nemotron-3.5-super-vl:free,Nemotron 3.5 Super VL (Free),NVIDIA,1000000,0,0,,,,,,0,,unmeasured,https://modelspeeds.com/models/nemotron-3-5-super-vl-free
 gpt-5-4-nano,openai/gpt-5.4-nano,GPT-5.4 Nano,OpenAI,400000,0.2,1.25,,,,,,0,,unmeasured,https://modelspeeds.com/models/gpt-5-4-nano
-gemma-4-31b-it,google/gemma-4-31b-it,Gemma 4 31B,Google,262144,0.069,0.116,,,,,,0,,unmeasured,https://modelspeeds.com/models/gemma-4-31b-it
+gemma-4-31b-it,google/gemma-4-31b-it,Gemma 4 31B,Google,262144,0.103,0.173,,,,,,0,,unmeasured,https://modelspeeds.com/models/gemma-4-31b-it
 intellect-4-free,prime-intellect/intellect-4:free,INTELLECT-4 (Free),Prime Intellect,1048576,0,0,,,,,,0,,unmeasured,https://modelspeeds.com/models/intellect-4-free
 flint-v1-1-free,recursive/flint-v1.1:free,Flint 1.1 (Free),Recursive,262144,0,0,,,,,,0,,unmeasured,https://modelspeeds.com/models/flint-v1-1-free
 lfm-3-1-7b-free,liquid/lfm-3-1.7b:free,LFM3-1.7B (Free),Liquid AI,262144,0,0,,,,,,0,,unmeasured,https://modelspeeds.com/models/lfm-3-1-7b-free
