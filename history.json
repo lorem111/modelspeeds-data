@@ -1,246 +1,246 @@
 {
-  "updatedAt": "2026-12-29T22:31:09.879Z",
+  "updatedAt": "2026-12-31T22:30:57.039Z",
   "probeSource": "cliproxy-snapshot",
   "stats": {
     "claude-opus-5-6": {
-      "sampleCount": 11,
-      "totalAttempts": 11,
+      "sampleCount": 13,
+      "totalAttempts": 13,
       "successRate": 1,
       "p50TtftMs": 2961,
-      "p95TtftMs": 5674,
-      "p50TokPerSec": 108.8
+      "p95TtftMs": 7438,
+      "p50TokPerSec": 109.9
     },
     "claude-opus-5-5": {
-      "sampleCount": 11,
-      "totalAttempts": 11,
+      "sampleCount": 13,
+      "totalAttempts": 13,
       "successRate": 1,
       "p50TtftMs": 5409,
-      "p95TtftMs": 8108,
-      "p50TokPerSec": 132
+      "p95TtftMs": 9671,
+      "p50TokPerSec": 130
     },
     "gpt-6-3-astra": {
-      "sampleCount": 11,
-      "totalAttempts": 11,
+      "sampleCount": 13,
+      "totalAttempts": 13,
       "successRate": 1,
-      "p50TtftMs": 5978,
-      "p95TtftMs": 8367,
+      "p50TtftMs": 5639,
+      "p95TtftMs": 8105,
       "p50TokPerSec": 95.3
     },
     "claude-fable-5-2": {
-      "sampleCount": 7,
-      "totalAttempts": 11,
-      "successRate": 0.636,
-      "p50TtftMs": 5840,
-      "p95TtftMs": 7112,
-      "p50TokPerSec": 126.4
+      "sampleCount": 8,
+      "totalAttempts": 13,
+      "successRate": 0.615,
+      "p50TtftMs": 5413,
+      "p95TtftMs": 7103,
+      "p50TokPerSec": 126
     },
     "gemini-4-neon": {
-      "sampleCount": 11,
-      "totalAttempts": 11,
+      "sampleCount": 13,
+      "totalAttempts": 13,
       "successRate": 1,
       "p50TtftMs": 19785,
-      "p95TtftMs": 26461,
-      "p50TokPerSec": 258.8
+      "p95TtftMs": 26679,
+      "p50TokPerSec": 245.7
     },
     "kimi-k3-1-pro": {
-      "sampleCount": 4,
-      "totalAttempts": 11,
-      "successRate": 0.364,
-      "p50TtftMs": 9540,
-      "p95TtftMs": 14010,
-      "p50TokPerSec": 882.7
+      "sampleCount": 5,
+      "totalAttempts": 13,
+      "successRate": 0.385,
+      "p50TtftMs": 6811,
+      "p95TtftMs": 13907,
+      "p50TokPerSec": 1580
     },
     "grok-4-7": {
-      "sampleCount": 11,
-      "totalAttempts": 11,
+      "sampleCount": 13,
+      "totalAttempts": 13,
       "successRate": 1,
-      "p50TtftMs": 13241,
-      "p95TtftMs": 17419,
+      "p50TtftMs": 12677,
+      "p95TtftMs": 17392,
       "p50TokPerSec": 233.9
     },
     "claude-sonnet-5-6": {
-      "sampleCount": 11,
-      "totalAttempts": 11,
+      "sampleCount": 13,
+      "totalAttempts": 13,
       "successRate": 1,
-      "p50TtftMs": 2473,
-      "p95TtftMs": 8836,
+      "p50TtftMs": 1210,
+      "p95TtftMs": 8127,
       "p50TokPerSec": 163.7
     },
     "qwen4-max": {
-      "sampleCount": 7,
-      "totalAttempts": 11,
-      "successRate": 0.636,
-      "p50TtftMs": 6754,
-      "p95TtftMs": 7414,
+      "sampleCount": 9,
+      "totalAttempts": 13,
+      "successRate": 0.692,
+      "p50TtftMs": 6872,
+      "p95TtftMs": 10008,
       "p50TokPerSec": 240
     },
     "minimax-m4": {
       "sampleCount": 2,
-      "totalAttempts": 11,
-      "successRate": 0.182,
+      "totalAttempts": 13,
+      "successRate": 0.154,
       "p50TtftMs": 3765,
       "p95TtftMs": 3900,
       "p50TokPerSec": 1141.7
     },
     "glm-5-4": {
       "sampleCount": 0,
-      "totalAttempts": 11,
+      "totalAttempts": 13,
       "successRate": 0,
       "p50TtftMs": null,
       "p95TtftMs": null,
       "p50TokPerSec": null
     },
     "claude-sonnet-5-5": {
-      "sampleCount": 11,
-      "totalAttempts": 11,
+      "sampleCount": 13,
+      "totalAttempts": 13,
       "successRate": 1,
-      "p50TtftMs": 889,
-      "p95TtftMs": 8770,
-      "p50TokPerSec": 111.3
+      "p50TtftMs": 864,
+      "p95TtftMs": 8736,
+      "p50TokPerSec": 109.2
     },
     "gpt-6-2-sol": {
-      "sampleCount": 11,
-      "totalAttempts": 11,
+      "sampleCount": 13,
+      "totalAttempts": 13,
       "successRate": 1,
       "p50TtftMs": 3202,
-      "p95TtftMs": 18366,
+      "p95TtftMs": 15908,
       "p50TokPerSec": 177.3
     },
     "gemini-helium": {
-      "sampleCount": 11,
-      "totalAttempts": 11,
+      "sampleCount": 13,
+      "totalAttempts": 13,
       "successRate": 1,
-      "p50TtftMs": 13250,
-      "p95TtftMs": 27085,
+      "p50TtftMs": 13418,
+      "p95TtftMs": 25734,
       "p50TokPerSec": 406.7
     },
     "gemini-4-carbon": {
-      "sampleCount": 11,
-      "totalAttempts": 11,
+      "sampleCount": 13,
+      "totalAttempts": 13,
       "successRate": 1,
-      "p50TtftMs": 6953,
-      "p95TtftMs": 17466,
+      "p50TtftMs": 7359,
+      "p95TtftMs": 27387,
       "p50TokPerSec": 66.4
     },
     "gemini-4-hydrogen": {
-      "sampleCount": 11,
-      "totalAttempts": 11,
+      "sampleCount": 13,
+      "totalAttempts": 13,
       "successRate": 1,
-      "p50TtftMs": 11765,
-      "p95TtftMs": 16262,
+      "p50TtftMs": 11232,
+      "p95TtftMs": 16132,
       "p50TokPerSec": 286.8
     },
     "kimi-k3": {
-      "sampleCount": 10,
-      "totalAttempts": 11,
-      "successRate": 0.909,
-      "p50TtftMs": 5924,
-      "p95TtftMs": 13087,
-      "p50TokPerSec": 1339.6
+      "sampleCount": 11,
+      "totalAttempts": 13,
+      "successRate": 0.846,
+      "p50TtftMs": 5746,
+      "p95TtftMs": 12917,
+      "p50TokPerSec": 1240.3
     },
     "gpt-6-1-terra": {
-      "sampleCount": 11,
-      "totalAttempts": 11,
+      "sampleCount": 13,
+      "totalAttempts": 13,
       "successRate": 1,
-      "p50TtftMs": 4513,
-      "p95TtftMs": 6580,
-      "p50TokPerSec": 180.9
+      "p50TtftMs": 4185,
+      "p95TtftMs": 6542,
+      "p50TokPerSec": 196.1
     },
     "deepseek-v4-pro-0813": {
-      "sampleCount": 2,
-      "totalAttempts": 11,
-      "successRate": 0.182,
-      "p50TtftMs": 1847,
-      "p95TtftMs": 1878,
-      "p50TokPerSec": 58.1
+      "sampleCount": 3,
+      "totalAttempts": 13,
+      "successRate": 0.231,
+      "p50TtftMs": 1813,
+      "p95TtftMs": 1874,
+      "p50TokPerSec": 54.5
     },
     "deepseek-v4-1-flash-1214": {
       "sampleCount": 5,
-      "totalAttempts": 11,
-      "successRate": 0.455,
+      "totalAttempts": 13,
+      "successRate": 0.385,
       "p50TtftMs": 4944,
       "p95TtftMs": 6128,
       "p50TokPerSec": 560
     },
     "mistral-large-4-0": {
       "sampleCount": 2,
-      "totalAttempts": 11,
-      "successRate": 0.182,
+      "totalAttempts": 13,
+      "successRate": 0.154,
       "p50TtftMs": 6823,
       "p95TtftMs": 7544,
       "p50TokPerSec": 123
     },
     "claude-haiku-5-5": {
-      "sampleCount": 11,
-      "totalAttempts": 11,
+      "sampleCount": 13,
+      "totalAttempts": 13,
       "successRate": 1,
-      "p50TtftMs": 2523,
-      "p95TtftMs": 7844,
-      "p50TokPerSec": 199.1
+      "p50TtftMs": 882,
+      "p95TtftMs": 6933,
+      "p50TokPerSec": 199
     },
     "kimi-k2-7-code": {
-      "sampleCount": 8,
-      "totalAttempts": 11,
-      "successRate": 0.727,
-      "p50TtftMs": 2373,
-      "p95TtftMs": 5243,
+      "sampleCount": 10,
+      "totalAttempts": 13,
+      "successRate": 0.769,
+      "p50TtftMs": 2367,
+      "p95TtftMs": 5233,
       "p50TokPerSec": 207.6
     },
     "gpt-6-luna": {
-      "sampleCount": 11,
-      "totalAttempts": 11,
+      "sampleCount": 13,
+      "totalAttempts": 13,
       "successRate": 1,
       "p50TtftMs": 981,
-      "p95TtftMs": 5165,
+      "p95TtftMs": 4877,
       "p50TokPerSec": 60.3
     },
     "gemini-3-5-flash-lite": {
-      "sampleCount": 11,
-      "totalAttempts": 11,
+      "sampleCount": 13,
+      "totalAttempts": 13,
       "successRate": 1,
-      "p50TtftMs": 2735,
-      "p95TtftMs": 4806,
+      "p50TtftMs": 1225,
+      "p95TtftMs": 4775,
       "p50TokPerSec": 211.2
     },
     "glm-5-3-flash": {
-      "sampleCount": 1,
-      "totalAttempts": 11,
-      "successRate": 0.091,
-      "p50TtftMs": 5381,
-      "p95TtftMs": null,
-      "p50TokPerSec": 970.2
+      "sampleCount": 2,
+      "totalAttempts": 13,
+      "successRate": 0.154,
+      "p50TtftMs": 3114,
+      "p95TtftMs": 5154,
+      "p50TokPerSec": 533.4
     },
     "gemini-3-1-flash-lite": {
-      "sampleCount": 11,
-      "totalAttempts": 11,
+      "sampleCount": 13,
+      "totalAttempts": 13,
       "successRate": 1,
-      "p50TtftMs": 1153,
-      "p95TtftMs": 3145,
-      "p50TokPerSec": 174.6
+      "p50TtftMs": 1117,
+      "p95TtftMs": 3144,
+      "p50TokPerSec": 180.5
     },
     "grok-4-3": {
-      "sampleCount": 7,
-      "totalAttempts": 11,
-      "successRate": 0.636,
+      "sampleCount": 9,
+      "totalAttempts": 13,
+      "successRate": 0.692,
       "p50TtftMs": 13764,
-      "p95TtftMs": 19766,
-      "p50TokPerSec": 128.9
+      "p95TtftMs": 19291,
+      "p50TokPerSec": 123.3
     },
     "gemini-3-8-flash": {
-      "sampleCount": 4,
-      "totalAttempts": 11,
-      "successRate": 0.364,
-      "p50TtftMs": 12156,
-      "p95TtftMs": 14321,
-      "p50TokPerSec": 472.3
+      "sampleCount": 5,
+      "totalAttempts": 13,
+      "successRate": 0.385,
+      "p50TtftMs": 11889,
+      "p95TtftMs": 14209,
+      "p50TokPerSec": 468
     },
     "qwen4-35b-a3b": {
-      "sampleCount": 2,
-      "totalAttempts": 6,
-      "successRate": 0.333,
-      "p50TtftMs": 5326,
-      "p95TtftMs": 7967,
-      "p50TokPerSec": 118.3
+      "sampleCount": 3,
+      "totalAttempts": 8,
+      "successRate": 0.375,
+      "p50TtftMs": 2991,
+      "p95TtftMs": 7734,
+      "p50TokPerSec": 166.6
     }
   },
   "models": {
@@ -310,6 +310,18 @@
         "ttftMs": 1815,
         "tokPerSec": 102.1,
         "tokensEstimated": false
+      },
+      {
+        "ts": "2026-12-30T22:30:14.612Z",
+        "ttftMs": 8663,
+        "tokPerSec": 109.9,
+        "tokensEstimated": false
+      },
+      {
+        "ts": "2026-12-31T22:30:08.537Z",
+        "ttftMs": 1564,
+        "tokPerSec": 119.7,
+        "tokensEstimated": false
       }
     ],
     "claude-opus-5-5": [
@@ -377,6 +389,18 @@
         "ts": "2026-12-29T22:30:11.703Z",
         "ttftMs": 5409,
         "tokPerSec": 129.2,
+        "tokensEstimated": true
+      },
+      {
+        "ts": "2026-12-30T22:30:17.254Z",
+        "ttftMs": 11656,
+        "tokPerSec": 127.8,
+        "tokensEstimated": true
+      },
+      {
+        "ts": "2026-12-31T22:30:11.331Z",
+        "ttftMs": 4731,
+        "tokPerSec": 127.1,
         "tokensEstimated": true
       }
     ],
@@ -446,6 +470,18 @@
         "ttftMs": 5164,
         "tokPerSec": 100.7,
         "tokensEstimated": true
+      },
+      {
+        "ts": "2026-12-30T22:30:10.961Z",
+        "ttftMs": 5639,
+        "tokPerSec": 219.6,
+        "tokensEstimated": true
+      },
+      {
+        "ts": "2026-12-31T22:30:11.055Z",
+        "ttftMs": 4133,
+        "tokPerSec": 84.5,
+        "tokensEstimated": true
       }
     ],
     "claude-fable-5-2": [
@@ -489,6 +525,12 @@
         "ts": "2026-12-27T22:30:09.782Z",
         "ttftMs": 4444,
         "tokPerSec": 117,
+        "tokensEstimated": true
+      },
+      {
+        "ts": "2026-12-31T22:30:16.002Z",
+        "ttftMs": 4509,
+        "tokPerSec": 122.7,
         "tokensEstimated": true
       }
     ],
@@ -558,6 +600,18 @@
         "ttftMs": 19721,
         "tokPerSec": 240.1,
         "tokensEstimated": true
+      },
+      {
+        "ts": "2026-12-30T22:30:32.384Z",
+        "ttftMs": 26155,
+        "tokPerSec": 233,
+        "tokensEstimated": true
+      },
+      {
+        "ts": "2026-12-31T22:30:25.419Z",
+        "ttftMs": 18633,
+        "tokPerSec": 245.7,
+        "tokensEstimated": true
       }
     ],
     "grok-4-7": [
@@ -625,6 +679,18 @@
         "ts": "2026-12-29T22:30:30.707Z",
         "ttftMs": 13241,
         "tokPerSec": 185.8,
+        "tokensEstimated": true
+      },
+      {
+        "ts": "2026-12-30T22:30:41.395Z",
+        "ttftMs": 9562,
+        "tokPerSec": 278.4,
+        "tokensEstimated": true
+      },
+      {
+        "ts": "2026-12-31T22:30:23.052Z",
+        "ttftMs": 8676,
+        "tokPerSec": 219.6,
         "tokensEstimated": true
       }
     ],
@@ -694,6 +760,18 @@
         "ttftMs": 852,
         "tokPerSec": 177.6,
         "tokensEstimated": false
+      },
+      {
+        "ts": "2026-12-30T22:30:42.810Z",
+        "ttftMs": 861,
+        "tokPerSec": 192.6,
+        "tokensEstimated": false
+      },
+      {
+        "ts": "2026-12-31T22:30:24.598Z",
+        "ttftMs": 919,
+        "tokPerSec": 156.2,
+        "tokensEstimated": false
       }
     ],
     "qwen4-max": [
@@ -737,6 +815,18 @@
         "ts": "2026-12-29T22:30:24.163Z",
         "ttftMs": 5390,
         "tokPerSec": 310.7,
+        "tokensEstimated": true
+      },
+      {
+        "ts": "2026-12-30T22:30:44.168Z",
+        "ttftMs": 11098,
+        "tokPerSec": 118.3,
+        "tokensEstimated": true
+      },
+      {
+        "ts": "2026-12-31T22:30:24.384Z",
+        "ttftMs": 8374,
+        "tokPerSec": 640,
         "tokensEstimated": true
       }
     ],
@@ -820,6 +910,18 @@
         "ttftMs": 889,
         "tokPerSec": 115.1,
         "tokensEstimated": false
+      },
+      {
+        "ts": "2026-12-30T22:30:53.059Z",
+        "ttftMs": 811,
+        "tokPerSec": 109.2,
+        "tokensEstimated": false
+      },
+      {
+        "ts": "2026-12-31T22:30:31.022Z",
+        "ttftMs": 725,
+        "tokPerSec": 101.4,
+        "tokensEstimated": false
       }
     ],
     "gpt-6-2-sol": [
@@ -887,6 +989,18 @@
         "ts": "2026-12-29T22:30:34.738Z",
         "ttftMs": 3174,
         "tokPerSec": 178,
+        "tokensEstimated": false
+      },
+      {
+        "ts": "2026-12-30T22:30:51.226Z",
+        "ttftMs": 4037,
+        "tokPerSec": 142.7,
+        "tokensEstimated": false
+      },
+      {
+        "ts": "2026-12-31T22:30:33.160Z",
+        "ttftMs": 3064,
+        "tokPerSec": 178.4,
         "tokensEstimated": false
       }
     ],
@@ -956,6 +1070,18 @@
         "ttftMs": 11521,
         "tokPerSec": 246.2,
         "tokensEstimated": true
+      },
+      {
+        "ts": "2026-12-30T22:31:00.930Z",
+        "ttftMs": 15112,
+        "tokPerSec": 469.2,
+        "tokensEstimated": true
+      },
+      {
+        "ts": "2026-12-31T22:30:41.002Z",
+        "ttftMs": 13418,
+        "tokPerSec": 224.5,
+        "tokensEstimated": true
       }
     ],
     "gemini-4-carbon": [
@@ -1024,6 +1150,18 @@
         "ttftMs": 5641,
         "tokPerSec": 74.4,
         "tokensEstimated": false
+      },
+      {
+        "ts": "2026-12-30T22:30:56.073Z",
+        "ttftMs": 8856,
+        "tokPerSec": 56.2,
+        "tokensEstimated": false
+      },
+      {
+        "ts": "2026-12-31T22:30:42.724Z",
+        "ttftMs": 32099,
+        "tokPerSec": 182.5,
+        "tokensEstimated": true
       }
     ],
     "gemini-4-hydrogen": [
@@ -1092,6 +1230,18 @@
         "ttftMs": 10310,
         "tokPerSec": 338,
         "tokensEstimated": true
+      },
+      {
+        "ts": "2026-12-30T22:31:04.851Z",
+        "ttftMs": 11232,
+        "tokPerSec": 197.8,
+        "tokensEstimated": true
+      },
+      {
+        "ts": "2026-12-31T22:30:41.323Z",
+        "ttftMs": 8692,
+        "tokPerSec": 294.5,
+        "tokensEstimated": true
       }
     ],
     "kimi-k3": [
@@ -1154,6 +1304,12 @@
         "ttftMs": 11207,
         "tokPerSec": 1600,
         "tokensEstimated": true
+      },
+      {
+        "ts": "2026-12-31T22:30:36.130Z",
+        "ttftMs": 2893,
+        "tokPerSec": 1240.3,
+        "tokensEstimated": false
       }
     ],
     "gpt-6-1-terra": [
@@ -1221,6 +1377,18 @@
         "ts": "2026-12-29T22:30:44.581Z",
         "ttftMs": 1225,
         "tokPerSec": 58.8,
+        "tokensEstimated": false
+      },
+      {
+        "ts": "2026-12-30T22:31:01.112Z",
+        "ttftMs": 4185,
+        "tokPerSec": 197.5,
+        "tokensEstimated": false
+      },
+      {
+        "ts": "2026-12-31T22:30:39.795Z",
+        "ttftMs": 2939,
+        "tokPerSec": 216.9,
         "tokensEstimated": false
       }
     ],
@@ -1290,6 +1458,18 @@
         "ttftMs": 882,
         "tokPerSec": 196.9,
         "tokensEstimated": false
+      },
+      {
+        "ts": "2026-12-30T22:31:02.402Z",
+        "ttftMs": 653,
+        "tokPerSec": 192.5,
+        "tokensEstimated": false
+      },
+      {
+        "ts": "2026-12-31T22:30:42.950Z",
+        "ttftMs": 822,
+        "tokPerSec": 160,
+        "tokensEstimated": false
       }
     ],
     "kimi-k2-7-code": [
@@ -1339,6 +1519,18 @@
         "ts": "2026-12-28T22:30:57.724Z",
         "ttftMs": 1276,
         "tokPerSec": 53.2,
+        "tokensEstimated": false
+      },
+      {
+        "ts": "2026-12-30T22:31:08.603Z",
+        "ttftMs": 3133,
+        "tokPerSec": 1247.9,
+        "tokensEstimated": false
+      },
+      {
+        "ts": "2026-12-31T22:30:45.718Z",
+        "ttftMs": 1594,
+        "tokPerSec": 57.9,
         "tokensEstimated": false
       }
     ],
@@ -1408,6 +1600,18 @@
         "ttftMs": 837,
         "tokPerSec": 60.3,
         "tokensEstimated": false
+      },
+      {
+        "ts": "2026-12-30T22:31:06.645Z",
+        "ttftMs": 770,
+        "tokPerSec": 59.8,
+        "tokensEstimated": false
+      },
+      {
+        "ts": "2026-12-31T22:30:46.241Z",
+        "ttftMs": 1123,
+        "tokPerSec": 60,
+        "tokensEstimated": false
       }
     ],
     "gemini-3-5-flash-lite": [
@@ -1475,6 +1679,18 @@
         "ts": "2026-12-29T22:31:01.951Z",
         "ttftMs": 1225,
         "tokPerSec": 192.6,
+        "tokensEstimated": false
+      },
+      {
+        "ts": "2026-12-30T22:31:13.743Z",
+        "ttftMs": 951,
+        "tokPerSec": 207,
+        "tokensEstimated": false
+      },
+      {
+        "ts": "2026-12-31T22:30:48.351Z",
+        "ttftMs": 888,
+        "tokPerSec": 257.3,
         "tokensEstimated": false
       }
     ],
@@ -1544,6 +1760,18 @@
         "ttftMs": 1117,
         "tokPerSec": 162.2,
         "tokensEstimated": false
+      },
+      {
+        "ts": "2026-12-30T22:31:14.932Z",
+        "ttftMs": 954,
+        "tokPerSec": 236.5,
+        "tokensEstimated": false
+      },
+      {
+        "ts": "2026-12-31T22:30:48.632Z",
+        "ttftMs": 814,
+        "tokPerSec": 272.8,
+        "tokensEstimated": false
       }
     ],
     "grok-4-3": [
@@ -1588,6 +1816,18 @@
         "ttftMs": 10425,
         "tokPerSec": 100.5,
         "tokensEstimated": true
+      },
+      {
+        "ts": "2026-12-30T22:31:17.993Z",
+        "ttftMs": 14800,
+        "tokPerSec": 117,
+        "tokensEstimated": true
+      },
+      {
+        "ts": "2026-12-31T22:30:57.033Z",
+        "ttftMs": 13263,
+        "tokPerSec": 98.2,
+        "tokensEstimated": true
       }
     ],
     "kimi-k3-1-pro": [
@@ -1613,6 +1853,12 @@
         "ts": "2026-12-25T20:02:22.906Z",
         "ttftMs": 6811,
         "tokPerSec": 1700,
+        "tokensEstimated": true
+      },
+      {
+        "ts": "2026-12-31T22:30:14.002Z",
+        "ttftMs": 2667,
+        "tokPerSec": 1780,
         "tokensEstimated": true
       }
     ],
@@ -1686,6 +1932,12 @@
         "ttftMs": 11623,
         "tokPerSec": 611.8,
         "tokensEstimated": true
+      },
+      {
+        "ts": "2026-12-30T22:31:21.198Z",
+        "ttftMs": 10058,
+        "tokPerSec": 455.9,
+        "tokensEstimated": true
       }
     ],
     "glm-5-3-flash": [
@@ -1694,6 +1946,12 @@
         "ttftMs": 5381,
         "tokPerSec": 970.2,
         "tokensEstimated": true
+      },
+      {
+        "ts": "2026-12-31T22:30:47.222Z",
+        "ttftMs": 846,
+        "tokPerSec": 96.6,
+        "tokensEstimated": false
       }
     ],
     "deepseek-v4-pro-0813": [
@@ -1708,6 +1966,12 @@
         "ttftMs": 1813,
         "tokPerSec": 54.5,
         "tokensEstimated": false
+      },
+      {
+        "ts": "2026-12-30T22:30:56.126Z",
+        "ttftMs": 1443,
+        "tokPerSec": 34.5,
+        "tokensEstimated": false
       }
     ],
     "qwen4-35b-a3b": [
@@ -1721,6 +1985,12 @@
         "ts": "2026-12-29T22:31:00.436Z",
         "ttftMs": 8261,
         "tokPerSec": 70.1,
+        "tokensEstimated": true
+      },
+      {
+        "ts": "2026-12-31T22:30:47.584Z",
+        "ttftMs": 2991,
+        "tokPerSec": 296.3,
         "tokensEstimated": true
       }
     ]
